@@ -110,7 +110,7 @@ PR 和 `main` 分支 push 会通过 GitHub Actions 自动检查资料结构与 R
 包含 23 真题、2025 届回忆版真题、24 练习、考前复习讲义、PDF 与 PPT 课件资料（含第 16-20 章电磁学分节课件）和期末复习总结。
 
 - 复习讲义: 2 个文件，见 [复习讲义/](%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E5%A4%8D%E4%B9%A0%E8%AE%B2%E4%B9%89/)。
-- 往年真题: 2 个文件，见 [往年真题/](%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E5%BE%80%E5%B9%B4%E7%9C%9F%E9%A2%98/)。
+- 往年真题: 3 个文件，见 [往年真题/](%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E5%BE%80%E5%B9%B4%E7%9C%9F%E9%A2%98/)。
 - 课件: 37 个文件，见 [课件/](%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E8%AF%BE%E4%BB%B6/)。
 - 题库练习: [大学物理_题库练习_24练习.pdf](%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E9%A2%98%E5%BA%93%E7%BB%83%E4%B9%A0/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86_%E9%A2%98%E5%BA%93%E7%BB%83%E4%B9%A0_24%E7%BB%83%E4%B9%A0.pdf)
 - 待复核资料: 8 个文件，见 [待复核资料/](%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E5%BE%85%E5%A4%8D%E6%A0%B8%E8%B5%84%E6%96%99/)。
@@ -328,12 +328,14 @@ Spring 框架与后端开发学习笔记（AOP、JWT、SpringBoot）。
 C++语言学习教材（C++ Primer Plus 等）。
 
 - 电子版教材: [C++程序设计_教材_C++ Primer Plus第6版（Stephen Prata）.pdf](C%2B%2B%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E7%94%B5%E5%AD%90%E7%89%88%E6%95%99%E6%9D%90/C%2B%2B%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1_%E6%95%99%E6%9D%90_C%2B%2B%20Primer%20Plus%E7%AC%AC6%E7%89%88%EF%BC%88Stephen%20Prata%EF%BC%89.pdf)
+- 往年真题: [C++程序设计_真题_软件学院23级回忆版.pdf](C%2B%2B%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E5%BE%80%E5%B9%B4%E7%9C%9F%E9%A2%98/C%2B%2B%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1_%E7%9C%9F%E9%A2%98_%E8%BD%AF%E4%BB%B6%E5%AD%A6%E9%99%A223%E7%BA%A7%E5%9B%9E%E5%BF%86%E7%89%88.pdf)
 
 ### C语言程序设计
 
 收录河南大学C语言程序设计课程电子版教材。
 
 - 电子版教材: [C语言程序设计_教材_C Primer Plus第6版（Stephen Prata）.pdf](C%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E7%94%B5%E5%AD%90%E7%89%88%E6%95%99%E6%9D%90/C%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1_%E6%95%99%E6%9D%90_C%20Primer%20Plus%E7%AC%AC6%E7%89%88%EF%BC%88Stephen%20Prata%EF%BC%89.pdf)
+- 题库练习: [C语言程序设计_样卷_模拟试题A含答案.md](C%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E9%A2%98%E5%BA%93%E7%BB%83%E4%B9%A0/C%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1_%E6%A0%B7%E5%8D%B7_%E6%A8%A1%E6%8B%9F%E8%AF%95%E9%A2%98A%E5%90%AB%E7%AD%94%E6%A1%88.md)
 
 ### 线性代数
 
@@ -356,6 +358,7 @@ C++语言学习教材（C++ Primer Plus 等）。
 - 待复核资料: 2 个文件，见 [待复核资料/](%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E5%BE%85%E5%A4%8D%E6%A0%B8%E8%B5%84%E6%96%99/)。
 - 电子版教材: [概率论与数理统计_教材_概率论与数理统计第5版（盛骤、谢式千、潘承毅）.pdf](%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E7%94%B5%E5%AD%90%E7%89%88%E6%95%99%E6%9D%90/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1_%E6%95%99%E6%9D%90_%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E7%AC%AC5%E7%89%88%EF%BC%88%E7%9B%9B%E9%AA%A4%E3%80%81%E8%B0%A2%E5%BC%8F%E5%8D%83%E3%80%81%E6%BD%98%E6%89%BF%E6%AF%85%EF%BC%89.pdf)
 - 笔记总结: [概率论与数理统计_笔记_复习笔记.pdf](%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E7%AC%94%E8%AE%B0%E6%80%BB%E7%BB%93/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1_%E7%AC%94%E8%AE%B0_%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0.pdf)
+- 往年真题: 6 个文件，见 [往年真题/](%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E5%BE%80%E5%B9%B4%E7%9C%9F%E9%A2%98/)。
 
 ### 中华民族共同体概论
 
