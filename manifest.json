@@ -7282,8 +7282,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 213295,
-          "sha256": "90628f064da01ca7c4b1757968fa7c92b9251485bbaa3aa5a9dcbf1e091fd9f7"
+          "bytes": 200622,
+          "sha256": "86ce54e7d65f3a1882d9c0ec2d0bc535b06604f950d74c24f20c503a3529245b"
         },
         {
           "subject": "线性代数",
@@ -7297,8 +7297,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 222020,
-          "sha256": "105dca3e53524384ab174442c6914c14ad45820b32687417b9b87272be33ae69"
+          "bytes": 216498,
+          "sha256": "478e9f12bd513db41531a0ffdd1b05bdd2d0e0755c3d99577df3d15edd829488"
         },
         {
           "subject": "线性代数",
@@ -7312,8 +7312,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 214593,
-          "sha256": "3efe06b3bd75a60e26d544d196228942c9ec2204ada4cafe230d873bb6dca44e"
+          "bytes": 205852,
+          "sha256": "81da7d0661697b1c1fca214da0b8ab09ad19f9ff7d7b34010308f3c495e23c4d"
         },
         {
           "subject": "线性代数",
@@ -7327,8 +7327,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 178268,
-          "sha256": "7f4129a74b6f09f6c391f606fb853cb325f00c96c96b4344380ce1671095077b"
+          "bytes": 162343,
+          "sha256": "e1d40a45dffe2b45e1327854d9826d96d62a85699624e129d99307ece8ff66cb"
         },
         {
           "subject": "线性代数",
@@ -7342,8 +7342,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 211475,
-          "sha256": "25042ff2c566354124f1975d9c47d4ef87cb4abd68bf5debc7fd353ffaf6f0a3"
+          "bytes": 189095,
+          "sha256": "793108e99991bb7d8211437c3f2c2a31f767a29f31fa368af208ae887f7afc3e"
         },
         {
           "subject": "线性代数",
@@ -7357,8 +7357,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 192009,
-          "sha256": "1ef264519fb9ef5603d72b9ef4f5e413450dee1a320f78b302aac74ae4d271ee"
+          "bytes": 175721,
+          "sha256": "e88b99befdf22e8861b2fe6f87dd0eede77ee7745f756ae4e6c4533202fa2945"
         },
         {
           "subject": "线性代数",
@@ -7372,8 +7372,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 244469,
-          "sha256": "6e4c240c702515bc73ed080f68ed458e6ef40712637e58496b5199a6b5b0d7ac"
+          "bytes": 234424,
+          "sha256": "422b6c140cff5643e720bb73b2f0b0db218f1d98b0b3d0f043c6bbd2ba759588"
         },
         {
           "subject": "线性代数",
@@ -7387,8 +7387,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 174151,
-          "sha256": "feea0e032289c35e67953712ba45859c802983566424333b756cb45773e6be67"
+          "bytes": 163465,
+          "sha256": "cb07e2ea1369f0eccd5c15eeacd73f2617507de7927fbc1c47249dc33b15fc37"
         },
         {
           "subject": "线性代数",
@@ -7402,8 +7402,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 177624,
-          "sha256": "12d02f1f8383d04fb668a8f523b5d8fbd390fae51656d9cd5bfc918be7ceba20"
+          "bytes": 163083,
+          "sha256": "216f19c5947e545d43400fbbb3c445cd4c6548e578a08b80160199328de7c63c"
         },
         {
           "subject": "线性代数",
@@ -7417,8 +7417,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 202064,
-          "sha256": "79c46b9ccc31a5f1f429e41c9e422b35e5d88f3088e69c5e920e47bcd63c8078"
+          "bytes": 188981,
+          "sha256": "38edde60876def861fb2a6a4419884283ec8dd8f0c3d08894c6e48ce9ed17f3f"
         },
         {
           "subject": "线性代数",
@@ -7432,8 +7432,8 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
-          "bytes": 197523,
-          "sha256": "db8f23c2693e7e6865def5b1668a09d82e3d49f2130dde89c1a144f0459ad85a"
+          "bytes": 189612,
+          "sha256": "4e07445d21f760c80dac10cf29ceb93387fd2451f7639e637847722d49bf1cde"
         }
       ]
     },
