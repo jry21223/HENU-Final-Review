@@ -1701,6 +1701,22 @@
           "bytes": 19974,
           "sha256": "99478263e19747ebafc94dfcdd154b997ce1b3752ac07fa867b44833dcbd36f9",
           "uncertainty": "content_uncertain"
+        },
+        {
+          "subject": "大学物理",
+          "role": "往年真题",
+          "title": "大学物理_真题_软件学院23级回忆版.pdf",
+          "publicPath": "大学物理/往年真题/大学物理_真题_软件学院23级回忆版.pdf",
+          "sourceType": "student_recall",
+          "sourceNote": "来源：腾讯频道「河南大学频道」帖子《软院大一题目23级回忆 程序设计+大学物理》，作者 凤尾竹，发布于 2026-05-28，浏览 4594。内容为软件学院 23 级学生凭记忆整理的「大学物理」考题截图，共 3 页合订。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "year": "2023级",
+          "college": "软件学院",
+          "uncertainty": "回忆版，题目表述与分值可能与真实卷面有出入。",
+          "bytes": 141422,
+          "sha256": "6509f089cc7a178c266767731ecacd893fd5521dbf3ff84d2e7cead42457a2d9"
         }
       ]
     },
@@ -7164,6 +7180,22 @@
           "licenseStatus": "authorized-redistribution",
           "bytes": 42137682,
           "sha256": "1b35f057c438220ec73440aa3e7e509b13b92a66fd5ad0dec7044bfbae93500c"
+        },
+        {
+          "subject": "C++程序设计",
+          "role": "往年真题",
+          "title": "C++程序设计_真题_软件学院23级回忆版.pdf",
+          "publicPath": "C++程序设计/往年真题/C++程序设计_真题_软件学院23级回忆版.pdf",
+          "sourceType": "student_recall",
+          "sourceNote": "来源：腾讯频道「河南大学频道」帖子《软院大一题目23级回忆 程序设计+大学物理》，作者 凤尾竹，发布于 2026-05-28，浏览 4594。内容为软件学院 23 级学生凭记忆整理的「程序设计基础（C++）」考题截图，共 6 页合订。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "year": "2023级",
+          "college": "软件学院",
+          "uncertainty": "回忆版，题目表述与分值可能与真实卷面有出入。",
+          "bytes": 208768,
+          "sha256": "4960b2956888e980f5a53325e6e1a1baae6609ccd497740af4fe2b950aff784c"
         }
       ]
     },
@@ -7188,6 +7220,20 @@
             ]
           },
           "licenseStatus": "authorized-redistribution"
+        },
+        {
+          "subject": "C语言程序设计",
+          "role": "题库练习",
+          "title": "C语言程序设计_样卷_模拟试题A含答案.md",
+          "publicPath": "C语言程序设计/题库练习/C语言程序设计_样卷_模拟试题A含答案.md",
+          "sourceType": "other",
+          "sourceNote": "由仓库维护者提供的「C语言程序设计模拟试题A（含答案）」，原始格式为 RTF，已去除排版转换为 Markdown。非河南大学官方试卷。",
+          "reviewStatus": "needs_review",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "uncertainty": "非官方试卷，适用课程与年份不明。",
+          "bytes": 18420,
+          "sha256": "ca38669d4d5215b24d39b84613b242deb2a3689525af49cb854687782ce511a7"
         }
       ]
     },
@@ -7493,6 +7539,96 @@
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference"
+        },
+        {
+          "subject": "概率论与数理统计",
+          "role": "往年真题",
+          "title": "概率论与数理统计_真题_2023-2024学年第1学期A卷.pdf",
+          "publicPath": "概率论与数理统计/往年真题/概率论与数理统计_真题_2023-2024学年第1学期A卷.pdf",
+          "sourceType": "course_group",
+          "sourceNote": "来源：河南大学课程群（QQ群）同学分享，2026-12-02 由群成员发布，2026-12-06 由仓库维护者转存。卷面为河南大学概率论与数理统计期末考试 A 卷。未经教务处或命题教师核实。",
+          "reviewStatus": "needs_review",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "year": "2023-2024学年",
+          "uncertainty": "原始出处未独立核实；卷面与当年实际考试是否完全一致无法确认。",
+          "bytes": 155685,
+          "sha256": "dab335f40b938e9766c1062f9614837e16ce32dd2f1e9847a8780748e1bd686b"
+        },
+        {
+          "subject": "概率论与数理统计",
+          "role": "往年真题",
+          "title": "概率论与数理统计_真题_2023-2024学年第2学期A卷.pdf",
+          "publicPath": "概率论与数理统计/往年真题/概率论与数理统计_真题_2023-2024学年第2学期A卷.pdf",
+          "sourceType": "course_group",
+          "sourceNote": "来源：河南大学课程群（QQ群）同学分享，2026-12-02 由群成员发布，2026-12-06 由仓库维护者转存。卷面为河南大学概率论与数理统计期末考试 A 卷。未经教务处或命题教师核实。",
+          "reviewStatus": "needs_review",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "year": "2023-2024学年",
+          "uncertainty": "原始出处未独立核实；卷面与当年实际考试是否完全一致无法确认。",
+          "bytes": 158076,
+          "sha256": "b1494f1e56300c4d29db0d39bd0cf0e9a602332a7979fbb97800b537d3261966"
+        },
+        {
+          "subject": "概率论与数理统计",
+          "role": "往年真题",
+          "title": "概率论与数理统计_真题_2024-2025学年第1学期A卷.pdf",
+          "publicPath": "概率论与数理统计/往年真题/概率论与数理统计_真题_2024-2025学年第1学期A卷.pdf",
+          "sourceType": "course_group",
+          "sourceNote": "来源：河南大学课程群（QQ群）同学分享，2026-12-02 由群成员发布，2026-12-06 由仓库维护者转存。卷面为河南大学概率论与数理统计期末考试 A 卷。未经教务处或命题教师核实。",
+          "reviewStatus": "needs_review",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "year": "2024-2025学年",
+          "uncertainty": "原始出处未独立核实；卷面与当年实际考试是否完全一致无法确认。",
+          "bytes": 158916,
+          "sha256": "1d86a04d6989e360192266c182b7dc532f3714f6af354aa992b733b80ce76e7d"
+        },
+        {
+          "subject": "概率论与数理统计",
+          "role": "往年真题",
+          "title": "概率论与数理统计_真题_2024-2025学年第2学期A卷.pdf",
+          "publicPath": "概率论与数理统计/往年真题/概率论与数理统计_真题_2024-2025学年第2学期A卷.pdf",
+          "sourceType": "course_group",
+          "sourceNote": "来源：河南大学课程群（QQ群）同学分享，2026-12-02 由群成员发布，2026-12-06 由仓库维护者转存。卷面为河南大学概率论与数理统计期末考试 A 卷。未经教务处或命题教师核实。",
+          "reviewStatus": "needs_review",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "year": "2024-2025学年",
+          "uncertainty": "原始出处未独立核实；卷面与当年实际考试是否完全一致无法确认。",
+          "bytes": 154276,
+          "sha256": "7f11fb6d6df7043edd32e0cc6bf6f6f6fc72da6f96b3a66252aaa663583056e6"
+        },
+        {
+          "subject": "概率论与数理统计",
+          "role": "往年真题",
+          "title": "概率论与数理统计_真题_2025-2026学年第1学期B卷.pdf",
+          "publicPath": "概率论与数理统计/往年真题/概率论与数理统计_真题_2025-2026学年第1学期B卷.pdf",
+          "sourceType": "course_group",
+          "sourceNote": "来源：河南大学课程群（QQ群）同学分享，2026-12-02 由群成员发布，2026-12-06 由仓库维护者转存。卷面为河南大学概率论与数理统计期末考试 B 卷。未经教务处或命题教师核实。",
+          "reviewStatus": "needs_review",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "year": "2025-2026学年",
+          "uncertainty": "原始出处未独立核实；卷面与当年实际考试是否完全一致无法确认。",
+          "bytes": 162761,
+          "sha256": "72f50b39eed6b7b0b7ccb67bed2167f76338dd761c340417a11a4ca20aaa6441"
+        },
+        {
+          "subject": "概率论与数理统计",
+          "role": "往年真题",
+          "title": "概率论与数理统计_真题_2025-2026学年第2学期A卷.pdf",
+          "publicPath": "概率论与数理统计/往年真题/概率论与数理统计_真题_2025-2026学年第2学期A卷.pdf",
+          "sourceType": "course_group",
+          "sourceNote": "来源：河南大学课程群（QQ群）同学分享，2026-12-02 由群成员发布，2026-12-06 由仓库维护者转存。卷面为河南大学概率论与数理统计期末考试 A 卷。未经教务处或命题教师核实。",
+          "reviewStatus": "needs_review",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "year": "2025-2026学年",
+          "uncertainty": "原始出处未独立核实；卷面与当年实际考试是否完全一致无法确认。",
+          "bytes": 163689,
+          "sha256": "9a8a3723816b72d4c4937205d661f811c924a716836733ef1159a93118916959"
         }
       ]
     },
