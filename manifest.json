@@ -8355,7 +8355,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 573799,
-          "sha256": "0fe75bed35de73442b134532bf11f9a5e6d779e3e136a0fbaccb8b22595db21f"
+          "sha256": "0fe75bed35de73442b134532bf11f9a5e6d779e3e136a0fbaccb8b22595db21f",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "中学语文教学设计",
@@ -8369,7 +8374,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 516343,
-          "sha256": "3e10ede9f5f250280a7e654ca5e2dcb5a102bf10b6a4f8bd07da71752a216eef"
+          "sha256": "3e10ede9f5f250280a7e654ca5e2dcb5a102bf10b6a4f8bd07da71752a216eef",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "中学语文教学设计",
@@ -8383,7 +8393,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 31368,
-          "sha256": "7c5637a2042f8fcc522bfe7a7cf2bf5a4e2e0129744d8755e9e48f0098faec0e"
+          "sha256": "7c5637a2042f8fcc522bfe7a7cf2bf5a4e2e0129744d8755e9e48f0098faec0e",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "中学语文教学设计",
@@ -8397,7 +8412,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 28158,
-          "sha256": "0e558e1fdf8a9077a9c0e9712ea9e4a6dc84db44ea256758dacd77cc80f664c8"
+          "sha256": "0e558e1fdf8a9077a9c0e9712ea9e4a6dc84db44ea256758dacd77cc80f664c8",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "中学语文教学设计",
@@ -8411,7 +8431,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 81230,
-          "sha256": "50cab1c910ad07c7ac69714dc8e9daa2bbbaafee1f048e584920851f7f14ef3f"
+          "sha256": "50cab1c910ad07c7ac69714dc8e9daa2bbbaafee1f048e584920851f7f14ef3f",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "中学语文教学设计",
@@ -8425,7 +8450,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 42739,
-          "sha256": "a366458f15a6d7298be8259bdccb89b48a27d0017a9d55c2ed9ed2fbdae2f5c2"
+          "sha256": "a366458f15a6d7298be8259bdccb89b48a27d0017a9d55c2ed9ed2fbdae2f5c2",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "中学语文教学设计",
@@ -8439,7 +8469,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 17011,
-          "sha256": "9d02467f054b5bdbbae202e163a547779bb536003f28c8dcee829cd78d3f039c"
+          "sha256": "9d02467f054b5bdbbae202e163a547779bb536003f28c8dcee829cd78d3f039c",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "中学语文教学设计",
@@ -8453,7 +8488,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 12518,
-          "sha256": "5833ff80d44c444b2ea50cd768a083a844cde3d848708b4dcc5fec26bda63657"
+          "sha256": "5833ff80d44c444b2ea50cd768a083a844cde3d848708b4dcc5fec26bda63657",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         }
       ]
     },
@@ -8473,7 +8513,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 237063,
-          "sha256": "5df61a010bdb1f4102ff4f48639a47253f83d7bc9e84f7c63da5b4bcb2c4d1f6"
+          "sha256": "5df61a010bdb1f4102ff4f48639a47253f83d7bc9e84f7c63da5b4bcb2c4d1f6",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8487,7 +8532,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 118867,
-          "sha256": "80b9438cc2dbe4e150ed1e28f075bed3b7a55461d08653a7d4a73178b7abf541"
+          "sha256": "80b9438cc2dbe4e150ed1e28f075bed3b7a55461d08653a7d4a73178b7abf541",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8501,7 +8551,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1505389,
-          "sha256": "1a8dfa6932e0c7e4902c5c25708c589af7f4f626ef92deb38fdf3f444d817322"
+          "sha256": "1a8dfa6932e0c7e4902c5c25708c589af7f4f626ef92deb38fdf3f444d817322",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8515,7 +8570,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 22738,
-          "sha256": "063978767a6ca872e57b1528e62c5f9825477929f677889072a05b7d8dde5602"
+          "sha256": "063978767a6ca872e57b1528e62c5f9825477929f677889072a05b7d8dde5602",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8529,7 +8589,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 5335223,
-          "sha256": "d55ca88931d0085b9251e9f24338d9088688cf3d44471f6e15d45d291712df65"
+          "sha256": "d55ca88931d0085b9251e9f24338d9088688cf3d44471f6e15d45d291712df65",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8543,7 +8608,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 280084,
-          "sha256": "2ac9c584e20b5e2f7cdabf8de52424c38ba452e6b7b8fcad9b63ba51a15d7a1a"
+          "sha256": "2ac9c584e20b5e2f7cdabf8de52424c38ba452e6b7b8fcad9b63ba51a15d7a1a",
+          "attribution": {
+            "collectors": [
+              "沙仁如麻薯"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8557,7 +8627,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 76354,
-          "sha256": "63ba414dc6955475994c30551c0004267dd4e13869ceab175629ad7227ce3316"
+          "sha256": "63ba414dc6955475994c30551c0004267dd4e13869ceab175629ad7227ce3316",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8571,7 +8646,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 182478,
-          "sha256": "51b0d3f194f20a2b0541c39d19a3e5571ebf73d78beeb9f54d06a85ce6889d0b"
+          "sha256": "51b0d3f194f20a2b0541c39d19a3e5571ebf73d78beeb9f54d06a85ce6889d0b",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8585,7 +8665,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 2671961,
-          "sha256": "a605621f07fa994d50dbe43f05b1a39cd27c1465ccc5051a6d5bea4b6ea3222f"
+          "sha256": "a605621f07fa994d50dbe43f05b1a39cd27c1465ccc5051a6d5bea4b6ea3222f",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8599,7 +8684,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 2248183,
-          "sha256": "63446defa2c302470b03af7b1b2cd5a4d84e4301288debe9e1935cedbc3896b8"
+          "sha256": "63446defa2c302470b03af7b1b2cd5a4d84e4301288debe9e1935cedbc3896b8",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8613,7 +8703,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 32726,
-          "sha256": "484ff3a776643eb02e8a2112652ce2a84ead20f3ea8337bb4bd8a6dc1f32aabc"
+          "sha256": "484ff3a776643eb02e8a2112652ce2a84ead20f3ea8337bb4bd8a6dc1f32aabc",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代文学",
@@ -8627,7 +8722,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 893016,
-          "sha256": "7b5fcf10715b1c7551435c4a7b093410eade4241afda1a5d9218d61d29b8f66e"
+          "sha256": "7b5fcf10715b1c7551435c4a7b093410eade4241afda1a5d9218d61d29b8f66e",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         }
       ]
     },
@@ -8647,7 +8747,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 71317,
-          "sha256": "1de17910d0887d4264e8201ba55667761786f57a9253699e545eeda2851203ce"
+          "sha256": "1de17910d0887d4264e8201ba55667761786f57a9253699e545eeda2851203ce",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古代汉语",
@@ -8661,7 +8766,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 133860,
-          "sha256": "e39595c1768c42c1c05871ae6844d271db554ff37e8e660eb670daca9a2e2b8b"
+          "sha256": "e39595c1768c42c1c05871ae6844d271db554ff37e8e660eb670daca9a2e2b8b",
+          "attribution": {
+            "collectors": [
+              "沙仁如麻薯"
+            ]
+          }
         },
         {
           "subject": "古代汉语",
@@ -8675,7 +8785,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 182403,
-          "sha256": "c2fd1937ce4eac8c44150303534c2352454980abffddee8385cdc7a9bc7b755a"
+          "sha256": "c2fd1937ce4eac8c44150303534c2352454980abffddee8385cdc7a9bc7b755a",
+          "attribution": {
+            "collectors": [
+              "沙仁如麻薯"
+            ]
+          }
         },
         {
           "subject": "古代汉语",
@@ -8689,7 +8804,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1350071,
-          "sha256": "f3098b158ff534886e64bd8b7a4a19454cf83fdc009a02447ee6cdfeb3de84fe"
+          "sha256": "f3098b158ff534886e64bd8b7a4a19454cf83fdc009a02447ee6cdfeb3de84fe",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         }
       ]
     },
@@ -8709,7 +8829,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 96920,
-          "sha256": "8024b85a8cb52215f961b4142e0cdcd972c8f261ec3d87bcf04c3b3490111bb8"
+          "sha256": "8024b85a8cb52215f961b4142e0cdcd972c8f261ec3d87bcf04c3b3490111bb8",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8723,7 +8848,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 3911089,
-          "sha256": "e8e53cbd75ad3bbb70741e0ca21f97619cef2691b0f2de6dea14588d94c6c00b"
+          "sha256": "e8e53cbd75ad3bbb70741e0ca21f97619cef2691b0f2de6dea14588d94c6c00b",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8737,7 +8867,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 4001403,
-          "sha256": "510b051ec41dc500e7346f658808e790b5851b7fbeab11f5b4631dafe0cfc2b4"
+          "sha256": "510b051ec41dc500e7346f658808e790b5851b7fbeab11f5b4631dafe0cfc2b4",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8751,7 +8886,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 962296,
-          "sha256": "05e070f9e21a017d18546534ee42d270db9483f082f9b21eb36e1e628fa36710"
+          "sha256": "05e070f9e21a017d18546534ee42d270db9483f082f9b21eb36e1e628fa36710",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8765,7 +8905,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 79676,
-          "sha256": "7d9e7c2056005297b026eb71434ad1b0652500738cf042756dbbbe24baea6afe"
+          "sha256": "7d9e7c2056005297b026eb71434ad1b0652500738cf042756dbbbe24baea6afe",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8779,7 +8924,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1235786,
-          "sha256": "425ec7cf8b8c6833fbf7b04476cc7b2cb4c6b8ee749ff900d3b8adf51028e7b2"
+          "sha256": "425ec7cf8b8c6833fbf7b04476cc7b2cb4c6b8ee749ff900d3b8adf51028e7b2",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8793,7 +8943,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 16442,
-          "sha256": "17aac8cc00aa8e8889907cb25f8cef306ddd60ecce89d0ca8bc6b71b44c700c4"
+          "sha256": "17aac8cc00aa8e8889907cb25f8cef306ddd60ecce89d0ca8bc6b71b44c700c4",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8807,7 +8962,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 4554709,
-          "sha256": "4630a525f4280b132ef0f25ba422101325e3a174dfb945012a19cf936ef6844d"
+          "sha256": "4630a525f4280b132ef0f25ba422101325e3a174dfb945012a19cf936ef6844d",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8821,7 +8981,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 573682,
-          "sha256": "6393468884c8728fec37309593939e66641e52bf96bacd5b7560f91fd5087de2"
+          "sha256": "6393468884c8728fec37309593939e66641e52bf96bacd5b7560f91fd5087de2",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8835,7 +9000,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 13828,
-          "sha256": "3bfee72887c33eb69bb05cbcdb4b1fb23ba26474aa46534566eed6fa38b0ac29"
+          "sha256": "3bfee72887c33eb69bb05cbcdb4b1fb23ba26474aa46534566eed6fa38b0ac29",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8849,7 +9019,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1123496,
-          "sha256": "760e8096333a20cad4322b0d7d95e16405a13b9ecb8533d3cf81bde08f2cec6a"
+          "sha256": "760e8096333a20cad4322b0d7d95e16405a13b9ecb8533d3cf81bde08f2cec6a",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8863,7 +9038,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 883126,
-          "sha256": "ec67fde88a7c9477c8ce81cda0e9290cbd1cf85e751f9ae1fe1cabe927da4016"
+          "sha256": "ec67fde88a7c9477c8ce81cda0e9290cbd1cf85e751f9ae1fe1cabe927da4016",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8877,7 +9057,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 186726,
-          "sha256": "6ef2ff8f4d1213edf1307cecd708473424faeb40e0dac6b2afd39419762e0f58"
+          "sha256": "6ef2ff8f4d1213edf1307cecd708473424faeb40e0dac6b2afd39419762e0f58",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8891,7 +9076,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 78943,
-          "sha256": "eeca22548e138ded3683a4bec6e421376771c0133e87715f6b7f3a808ed6e3f5"
+          "sha256": "eeca22548e138ded3683a4bec6e421376771c0133e87715f6b7f3a808ed6e3f5",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8905,7 +9095,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 14976632,
-          "sha256": "16372ba36956170914136d61a49d026cf7bcd96bc9d3bdc3ae2a34e2fd66d1cf"
+          "sha256": "16372ba36956170914136d61a49d026cf7bcd96bc9d3bdc3ae2a34e2fd66d1cf",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "古典文献学",
@@ -8919,7 +9114,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 338159,
-          "sha256": "94b1ed0657f489bcb591a8c1b34fea7fc1a8155197575ca69601781879b29b18"
+          "sha256": "94b1ed0657f489bcb591a8c1b34fea7fc1a8155197575ca69601781879b29b18",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         }
       ]
     },
@@ -8939,7 +9139,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1036289,
-          "sha256": "e98cb3958c1d5ff3795147dd13b7b7e7b83c915c2e91cf6fd7a1769b2cba9ee2"
+          "sha256": "e98cb3958c1d5ff3795147dd13b7b7e7b83c915c2e91cf6fd7a1769b2cba9ee2",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -8953,7 +9158,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1371567,
-          "sha256": "a4ba2d964a6b8ed4b21e027e0843ce436c56e8815f5039ac71fa662ee4556edb"
+          "sha256": "a4ba2d964a6b8ed4b21e027e0843ce436c56e8815f5039ac71fa662ee4556edb",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -8967,7 +9177,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1377761,
-          "sha256": "d9b3ec5fae4a66b8a6ca87d148c8dad3dcdc4eadf70f66294203f721147e423b"
+          "sha256": "d9b3ec5fae4a66b8a6ca87d148c8dad3dcdc4eadf70f66294203f721147e423b",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -8981,7 +9196,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1240976,
-          "sha256": "f91bb63848b1f7bdccc0e87f0dd837dfe5a4556b8a9786226c6a1f9a3358c5e6"
+          "sha256": "f91bb63848b1f7bdccc0e87f0dd837dfe5a4556b8a9786226c6a1f9a3358c5e6",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -8995,7 +9215,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1393473,
-          "sha256": "432044a614f1d3640dd7304c688a2334c482d106ebbc185647a0a362baccede4"
+          "sha256": "432044a614f1d3640dd7304c688a2334c482d106ebbc185647a0a362baccede4",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9009,7 +9234,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 863362,
-          "sha256": "eb862806f418fe731e4655e6cbcdb0b998b2d59218fd001ebc09e0d622931fbb"
+          "sha256": "eb862806f418fe731e4655e6cbcdb0b998b2d59218fd001ebc09e0d622931fbb",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9023,7 +9253,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 893298,
-          "sha256": "2cd9ab7137f976d82929ef5cbd727f2909db6045f1db957d09370845605aeefc"
+          "sha256": "2cd9ab7137f976d82929ef5cbd727f2909db6045f1db957d09370845605aeefc",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9037,7 +9272,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1251681,
-          "sha256": "c7f4fa1963735d1f3dc95c1d94d1290dca5bcda55e277486340d1401910156e6"
+          "sha256": "c7f4fa1963735d1f3dc95c1d94d1290dca5bcda55e277486340d1401910156e6",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9051,7 +9291,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1236563,
-          "sha256": "bf2fb92fd328be87cc66a148d72c49b1c3517f204cb8841a02b2e00dfe796075"
+          "sha256": "bf2fb92fd328be87cc66a148d72c49b1c3517f204cb8841a02b2e00dfe796075",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9065,7 +9310,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 8963473,
-          "sha256": "3ced301c4ef6badc62a3bf1bf5aa3f73b1987b97176e5f9d9484c437c9ca7716"
+          "sha256": "3ced301c4ef6badc62a3bf1bf5aa3f73b1987b97176e5f9d9484c437c9ca7716",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9079,7 +9329,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 954661,
-          "sha256": "9ffac7277601823ce6a3720764aed958bda8af952a94e0e217a637ff5a87bd7b"
+          "sha256": "9ffac7277601823ce6a3720764aed958bda8af952a94e0e217a637ff5a87bd7b",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9093,7 +9348,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 904549,
-          "sha256": "8515f80fe222c1e2cd35856f9c52b5aa934a3fb353de66f9942d51e55ca61a14"
+          "sha256": "8515f80fe222c1e2cd35856f9c52b5aa934a3fb353de66f9942d51e55ca61a14",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9107,7 +9367,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1089663,
-          "sha256": "0e74112670e0fa08b8905bd21028b411c4c29dbe3a55f23e1fe1f72e3f080754"
+          "sha256": "0e74112670e0fa08b8905bd21028b411c4c29dbe3a55f23e1fe1f72e3f080754",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9121,7 +9386,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1307210,
-          "sha256": "11c1a258e1fe460e051133400e9833cecd0ecad8d406e65edf45d6ee64f48d96"
+          "sha256": "11c1a258e1fe460e051133400e9833cecd0ecad8d406e65edf45d6ee64f48d96",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9135,7 +9405,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1058248,
-          "sha256": "f9125cbc5fb242133c318b69fc599e5409996d0225c421439d882dd4e7e036c2"
+          "sha256": "f9125cbc5fb242133c318b69fc599e5409996d0225c421439d882dd4e7e036c2",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9149,7 +9424,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1405477,
-          "sha256": "e490fb721441f115498495071f37871b01210b67794bb6e2d9c251f78919fab2"
+          "sha256": "e490fb721441f115498495071f37871b01210b67794bb6e2d9c251f78919fab2",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9163,7 +9443,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1047797,
-          "sha256": "ab5571d1f3eeda4a26a59e5db69120f0a4ce95836b8cc4575f1c7a10c6315367"
+          "sha256": "ab5571d1f3eeda4a26a59e5db69120f0a4ce95836b8cc4575f1c7a10c6315367",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9177,7 +9462,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 44254,
-          "sha256": "8cd48966aa546b0afb7366a4e7d10a49b805d5d4efad1f907ef2528090fd2ec7"
+          "sha256": "8cd48966aa546b0afb7366a4e7d10a49b805d5d4efad1f907ef2528090fd2ec7",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9191,7 +9481,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 87258,
-          "sha256": "690c736e2ce766fcc4b4d2f56ce333660cfe17f8a70858ac2bc2cb27a371806a"
+          "sha256": "690c736e2ce766fcc4b4d2f56ce333660cfe17f8a70858ac2bc2cb27a371806a",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9205,7 +9500,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 41854,
-          "sha256": "c9b06c81b43664e153c7e311c94ca208f5cfb62be7bbc1fda88b4cb22cead6fe"
+          "sha256": "c9b06c81b43664e153c7e311c94ca208f5cfb62be7bbc1fda88b4cb22cead6fe",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9219,7 +9519,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 21320,
-          "sha256": "54cd73817f826b57d7c69362e732cfb8b56a11496ce330b7d548bbc6e99a68d5"
+          "sha256": "54cd73817f826b57d7c69362e732cfb8b56a11496ce330b7d548bbc6e99a68d5",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "外国文学",
@@ -9233,7 +9538,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 61452,
-          "sha256": "330c57d219de91950bba005a51b5c4b260b3a7ecf67a4d52d26584536bf66beb"
+          "sha256": "330c57d219de91950bba005a51b5c4b260b3a7ecf67a4d52d26584536bf66beb",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         }
       ]
     },
@@ -9253,7 +9563,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 24478,
-          "sha256": "102b04b8a0715d9227e2c3f2344480254f00b105d38e2d442e3bfa96ff14822a"
+          "sha256": "102b04b8a0715d9227e2c3f2344480254f00b105d38e2d442e3bfa96ff14822a",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "当代文学",
@@ -9267,7 +9582,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 528017,
-          "sha256": "3f095069515e0bb0734a95e28f05a6c9febeb378ffd169d7b18efd9ec769a302"
+          "sha256": "3f095069515e0bb0734a95e28f05a6c9febeb378ffd169d7b18efd9ec769a302",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "当代文学",
@@ -9281,7 +9601,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 61112,
-          "sha256": "346dc6068f646b8140156a03e31364d7505490a6af75d9eecb628a864014e1f7"
+          "sha256": "346dc6068f646b8140156a03e31364d7505490a6af75d9eecb628a864014e1f7",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "当代文学",
@@ -9295,7 +9620,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1093048,
-          "sha256": "75d9f9c443cd003cd5b8163f4543522a42f9fc22f3f5fdd9e4d5ac707e11b8c8"
+          "sha256": "75d9f9c443cd003cd5b8163f4543522a42f9fc22f3f5fdd9e4d5ac707e11b8c8",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "当代文学",
@@ -9309,7 +9639,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 47586,
-          "sha256": "79e911af81e254d87e2a2fe4b3cbe2a323533954a7997ee492eea7d6d2427453"
+          "sha256": "79e911af81e254d87e2a2fe4b3cbe2a323533954a7997ee492eea7d6d2427453",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "当代文学",
@@ -9323,7 +9658,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 25250,
-          "sha256": "276ab68549816c225f41d99883508a5ccfd8a67bffe7b2a6e46734d7248aa7ae"
+          "sha256": "276ab68549816c225f41d99883508a5ccfd8a67bffe7b2a6e46734d7248aa7ae",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "当代文学",
@@ -9337,7 +9677,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 36069,
-          "sha256": "5fa1979ad87d525b9cd305738c44086e7740e1dc5fa65f654ec50700dcdd615c"
+          "sha256": "5fa1979ad87d525b9cd305738c44086e7740e1dc5fa65f654ec50700dcdd615c",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "当代文学",
@@ -9351,7 +9696,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 72504,
-          "sha256": "5476c962f87d7abc2ada911eebe7cc0208c67be3bfebc6a10dcbf1fc72471088"
+          "sha256": "5476c962f87d7abc2ada911eebe7cc0208c67be3bfebc6a10dcbf1fc72471088",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "当代文学",
@@ -9365,7 +9715,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 62858,
-          "sha256": "631f1806abdfa7699bcf82e0e2859316b9d5e3c532b515ae8f206c43128fa705"
+          "sha256": "631f1806abdfa7699bcf82e0e2859316b9d5e3c532b515ae8f206c43128fa705",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "当代文学",
@@ -9379,7 +9734,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 18695,
-          "sha256": "fabdcd35a624d8d135557902df8c0902da114cd82de3bfe2bb48c10f55122bac"
+          "sha256": "fabdcd35a624d8d135557902df8c0902da114cd82de3bfe2bb48c10f55122bac",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         }
       ]
     },
@@ -9399,7 +9759,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 55804,
-          "sha256": "9364bb58e15ba5bd92c114bec7502c258eb1c56b22270291b4bbe05c2847a003"
+          "sha256": "9364bb58e15ba5bd92c114bec7502c258eb1c56b22270291b4bbe05c2847a003",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "比较文学",
@@ -9413,7 +9778,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 845656,
-          "sha256": "9d2c2fb3433a6f5638978a4a526af2a3f501f616d804e655eb4277357e333ace"
+          "sha256": "9d2c2fb3433a6f5638978a4a526af2a3f501f616d804e655eb4277357e333ace",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "比较文学",
@@ -9427,7 +9797,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 16442,
-          "sha256": "56222520a7d33d39cc394c2f76faecc81649e46f8b075f09595041318673abf4"
+          "sha256": "56222520a7d33d39cc394c2f76faecc81649e46f8b075f09595041318673abf4",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "比较文学",
@@ -9441,7 +9816,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 956804,
-          "sha256": "11a3505f40bbc2d711ce62a1507fdf14ad0753910f02b35f732d9f64a5d56836"
+          "sha256": "11a3505f40bbc2d711ce62a1507fdf14ad0753910f02b35f732d9f64a5d56836",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "比较文学",
@@ -9455,7 +9835,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 56058,
-          "sha256": "5eb3d290a924838b90fe45468e674082a2fa5d626c9ecf753b4637cef200a1a7"
+          "sha256": "5eb3d290a924838b90fe45468e674082a2fa5d626c9ecf753b4637cef200a1a7",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "比较文学",
@@ -9469,7 +9854,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 1450756,
-          "sha256": "5e6bcde16264b95d6e81cee8d9c3137b65229a521a409e3f3e98859d5cfa73fe"
+          "sha256": "5e6bcde16264b95d6e81cee8d9c3137b65229a521a409e3f3e98859d5cfa73fe",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         }
       ]
     },
@@ -9489,7 +9879,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 30761,
-          "sha256": "43f0b18f5556c111a1e8c0544b5372bac779e5927a0ca22e6c68a8cebd2a7156"
+          "sha256": "43f0b18f5556c111a1e8c0544b5372bac779e5927a0ca22e6c68a8cebd2a7156",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "现代文学",
@@ -9503,7 +9898,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 18135,
-          "sha256": "f671b0b1f3c3cc20fcade02857bdb4d578badb863fe1cc18ab9b01178f77fe0c"
+          "sha256": "f671b0b1f3c3cc20fcade02857bdb4d578badb863fe1cc18ab9b01178f77fe0c",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "现代文学",
@@ -9517,7 +9917,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 41502,
-          "sha256": "52826c8d16d09d1cb64e8e29007b4225462e686800a064ebbef1de6af88bfbfe"
+          "sha256": "52826c8d16d09d1cb64e8e29007b4225462e686800a064ebbef1de6af88bfbfe",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "现代文学",
@@ -9531,7 +9936,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 14547,
-          "sha256": "bd121621505063ee4f033f1131b8c424fcbfbe22132ab5d1187b0f0fa2d4881d"
+          "sha256": "bd121621505063ee4f033f1131b8c424fcbfbe22132ab5d1187b0f0fa2d4881d",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "现代文学",
@@ -9545,7 +9955,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 10797,
-          "sha256": "969a146a10285cecad274a779bf39d84523246327a3f0959b7fe4e251e34db23"
+          "sha256": "969a146a10285cecad274a779bf39d84523246327a3f0959b7fe4e251e34db23",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "现代文学",
@@ -9559,7 +9974,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 20430,
-          "sha256": "6b8bb1d2bca1fff4992e99dda18e07f9873b960a4a8eec9bf08b92e7ffad1a29"
+          "sha256": "6b8bb1d2bca1fff4992e99dda18e07f9873b960a4a8eec9bf08b92e7ffad1a29",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "现代文学",
@@ -9573,7 +9993,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 34530,
-          "sha256": "2f259a48d24663140d2b1bf0454ec1ca1d3321a03a4f7ac6ee404022b784bc62"
+          "sha256": "2f259a48d24663140d2b1bf0454ec1ca1d3321a03a4f7ac6ee404022b784bc62",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         },
         {
           "subject": "现代文学",
@@ -9587,7 +10012,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 115321,
-          "sha256": "6bd490c01a6485d326b2289419c8f25f75a7459fcb304ecbc40f02c82936275d"
+          "sha256": "6bd490c01a6485d326b2289419c8f25f75a7459fcb304ecbc40f02c82936275d",
+          "attribution": {
+            "collectors": [
+              "Les Mains négatives"
+            ]
+          }
         }
       ]
     },
@@ -9607,7 +10037,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 7004,
-          "sha256": "42b8dee44cace7007616e4844933af5aec1e33b66ab366a682af71272419e4c2"
+          "sha256": "42b8dee44cace7007616e4844933af5aec1e33b66ab366a682af71272419e4c2",
+          "attribution": {
+            "collectors": [
+              "🌟"
+            ]
+          }
         },
         {
           "subject": "逻辑学",
@@ -9621,7 +10056,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 23662,
-          "sha256": "1dc7984875c4126a17957f38cfa3d7116f9388aca9d915a6c940ca0e7bce0ff3"
+          "sha256": "1dc7984875c4126a17957f38cfa3d7116f9388aca9d915a6c940ca0e7bce0ff3",
+          "attribution": {
+            "collectors": [
+              "🌟"
+            ]
+          }
         },
         {
           "subject": "逻辑学",
@@ -9635,7 +10075,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 632934,
-          "sha256": "165ceeb9c2ed6410c17d04d42a0d8df8fc2e0eaa249af097a79250cf1b6a2573"
+          "sha256": "165ceeb9c2ed6410c17d04d42a0d8df8fc2e0eaa249af097a79250cf1b6a2573",
+          "attribution": {
+            "collectors": [
+              "🌟"
+            ]
+          }
         },
         {
           "subject": "逻辑学",
@@ -9649,7 +10094,12 @@
           "containsPersonalInfo": false,
           "licenseStatus": "learning-reference",
           "bytes": 13531226,
-          "sha256": "2fc265b9cc4ac66dc0571f1cfc21071cd55eabf9dfb92e308792f58343118930"
+          "sha256": "2fc265b9cc4ac66dc0571f1cfc21071cd55eabf9dfb92e308792f58343118930",
+          "attribution": {
+            "collectors": [
+              "🌟"
+            ]
+          }
         }
       ]
     }
