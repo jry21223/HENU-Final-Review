@@ -111,6 +111,19 @@
           "year": "2023-2024",
           "college": "建筑学院",
           "major": "土木工程"
+        },
+        {
+          "subject": "高等数学A（一）",
+          "role": "复习讲义",
+          "title": "高等数学A（一）_复习讲义_高数基础知识速查.pdf",
+          "publicPath": "高等数学A（一）/复习讲义/高等数学A（一）_复习讲义_高数基础知识速查.pdf",
+          "sourceType": "course_group",
+          "sourceNote": "河南大学二手市场频道群友分享的整理版讲义，Typora 导出，无课程归属标注",
+          "reviewStatus": "needs_review",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 1267903,
+          "sha256": "75634c2dc3d75272bee5a0f93c145ec5da93835d9dc22814752433ac5bc14113"
         }
       ]
     },
