@@ -647,6 +647,40 @@
       ]
     },
     {
+      "name": "高等数学C",
+      "note": "收录第一学期期末 A 卷真题，卷面手写答案未经核对，仅供参考。",
+      "assets": [
+        {
+          "subject": "高等数学C",
+          "role": "往年真题",
+          "title": "高等数学C_真题_2022-2023学年第1学期期末A卷.pdf",
+          "publicPath": "高等数学C/往年真题/高等数学C_真题_2022-2023学年第1学期期末A卷.pdf",
+          "year": "2022-2023",
+          "sourceType": "teacher-handout",
+          "sourceNote": "老师分享的河南大学第一学期期末 A 卷真题，提供者确认可公开分享。扫描件已旋转拆页，手写答案未经核对，可能有误。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 265308,
+          "sha256": "60c1c384dfbacd13a761d782010f82736132cbae0f28353dd6f932fe9075f62b"
+        },
+        {
+          "subject": "高等数学C",
+          "role": "往年真题",
+          "title": "高等数学C_真题_2024-2025学年第1学期期末A卷.pdf",
+          "publicPath": "高等数学C/往年真题/高等数学C_真题_2024-2025学年第1学期期末A卷.pdf",
+          "year": "2024-2025",
+          "sourceType": "teacher-handout",
+          "sourceNote": "老师分享的河南大学第一学期期末 A 卷真题，提供者确认可公开分享。扫描件已旋转拆页，手写答案未经核对，可能有误。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 211246,
+          "sha256": "22c469fadfc5d2256aadc5f14e136c80af07cceab751b921ccaba2db1e51314b"
+        }
+      ]
+    },
+    {
       "name": "离散数学",
       "note": "包含 23 级真题、考前复习讲义、期末复习自总结，以及雨课堂导出的分节课程课件与章节知识总结。 新增 2026 年期末复习总结（Markdown 与 PDF）。",
       "assets": [
