@@ -7470,6 +7470,24 @@
               "chen"
             ]
           }
+        },
+        {
+          "subject": "线性代数",
+          "role": "往年真题",
+          "title": "线性代数期末试卷03",
+          "publicPath": "线性代数/往年真题/河大线性代数期末试卷03.docx",
+          "sourceType": "doc-converted",
+          "sourceNote": "往年真题图片转换整理",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 40992,
+          "sha256": "f485709de85bb7cab7957828c626a3362d2173ef20629faeafc259862b236bb4",
+          "attribution": {
+            "collectors": [
+              "chen"
+            ]
+          }
         }
       ]
     },
