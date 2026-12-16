@@ -7524,6 +7524,24 @@
               "chen"
             ]
           }
+        },
+        {
+          "subject": "线性代数",
+          "role": "往年真题",
+          "title": "线性代数期末试卷06",
+          "publicPath": "线性代数/往年真题/河大线性代数期末试卷06.docx",
+          "sourceType": "doc-converted",
+          "sourceNote": "往年真题图片转换整理",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 40370,
+          "sha256": "1322bd7ccd6a3109db2ce41ef6ce87c09000aafab33a7454ec7c5ac3fe91cd07",
+          "attribution": {
+            "collectors": [
+              "chen"
+            ]
+          }
         }
       ]
     },
