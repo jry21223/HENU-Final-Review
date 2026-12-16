@@ -7434,6 +7434,24 @@
           "licenseStatus": "learning-reference",
           "bytes": 189612,
           "sha256": "4e07445d21f760c80dac10cf29ceb93387fd2451f7639e637847722d49bf1cde"
+        },
+        {
+          "subject": "线性代数",
+          "role": "往年真题",
+          "title": "线性代数期末试卷01",
+          "publicPath": "线性代数/往年真题/河大线性代数期末试卷01.docx",
+          "sourceType": "doc-converted",
+          "sourceNote": "往年真题图片转换整理",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 41397,
+          "sha256": "f00adf095698dcd9c4b4e407b7b0f1f3e8496f360a0bb41d98e1a445071cb444",
+          "attribution": {
+            "collectors": [
+              "chen"
+            ]
+          }
         }
       ]
     },
