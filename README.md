@@ -539,6 +539,12 @@ C++语言学习教材（C++ Primer Plus 等）。
 
 - 往年真题: [逻辑 A卷](%E9%80%BB%E8%BE%91%E5%AD%A6/%E5%BE%80%E5%B9%B4%E7%9C%9F%E9%A2%98/%E9%80%BB%E8%BE%91%20A%E5%8D%B7.docx)
 - 笔记总结: 3 个文件，见 [笔记总结/](%E9%80%BB%E8%BE%91%E5%AD%A6/%E7%AC%94%E8%AE%B0%E6%80%BB%E7%BB%93/)。
+
+### 计算机系统基础
+
+收录同校公开复习资料。
+
+- 复习讲义: [计算机系统基础 · 知识点与例题精讲](%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/%E5%A4%8D%E4%B9%A0%E8%AE%B2%E4%B9%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80_%E8%AE%B2%E4%B9%89_%E7%9F%A5%E8%AF%86%E7%82%B9%E4%B8%8E%E4%BE%8B%E9%A2%98%E7%B2%BE%E8%AE%B2.pdf)
 <!-- MATERIALS:END -->
 
 ## 友情链接
