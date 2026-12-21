@@ -1017,6 +1017,25 @@
           "licenseStatus": "learning-reference",
           "bytes": 567489,
           "sha256": "6e22b3c425c9c51700eeaf40349a4363432c38716a7689e60bdf196f88a10529"
+        },
+        {
+          "subject": "离散数学",
+          "role": "复习讲义",
+          "title": "离散数学 · 知识点与例题精讲",
+          "publicPath": "离散数学/复习讲义/离散数学_讲义_知识点与例题精讲.pdf",
+          "year": "2026 秋",
+          "sourceType": "personal-note",
+          "sourceNote": "本人根据离散数学课程课件（8章26份，共743页）与雨课堂作业资料整理，编写过程使用 AI 辅助，供期末复习使用；未包含个人信息。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 1037872,
+          "sha256": "010edda0ae2e287cc31106a5969817dae52095e76128b71113d72eee50963b5f",
+          "attribution": {
+            "authors": [
+              "流沙"
+            ]
+          }
         }
       ]
     },
