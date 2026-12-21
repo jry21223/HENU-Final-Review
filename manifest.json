@@ -7741,6 +7741,50 @@
         {
           "subject": "概率论与数理统计",
           "role": "往年真题",
+          "title": "概率论与数理统计_真题_2020-2021学年第1学期B卷.pdf",
+          "publicPath": "概率论与数理统计/往年真题/概率论与数理统计_真题_2020-2021学年第1学期B卷.pdf",
+          "year": "2020-2021学年",
+          "college": "未核实",
+          "sourceType": "doc-converted",
+          "sourceNote": "据夸克网盘公开分享的匿名低清预览图（约 481×652～581×767 px，尚未取得高清原图）逐题排版重建，已移除原图中的水印与无关信息并保留收集来源署名；卷面为河南大学概率论与数理统计B 试卷 A卷，多处被水印遮挡或清晰度不足的字符已标注【待原图核对】，待获取原图后人工复核。",
+          "reviewStatus": "needs_review",
+          "uncertainty": "format_lossy",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "河南大学考试墙",
+              "河南大学小过儿"
+            ]
+          },
+          "bytes": 1098498,
+          "sha256": "357492952546ba0da8e731a631371bc88d386d0ca8faca2676a977a1a88374d2"
+        },
+        {
+          "subject": "概率论与数理统计",
+          "role": "往年真题",
+          "title": "概率论与数理统计_真题_2020-2021学年第2学期A卷.pdf",
+          "publicPath": "概率论与数理统计/往年真题/概率论与数理统计_真题_2020-2021学年第2学期A卷.pdf",
+          "year": "2020-2021学年",
+          "college": "未核实",
+          "sourceType": "doc-converted",
+          "sourceNote": "据夸克网盘公开分享的匿名预览图（约 1000×1349～1380 px，尚未取得高清原图）逐题排版重建，已移除原图中的水印与无关信息并保留收集来源署名；卷面为河南大学概率论与数理统计A 试卷 A卷，部分被水印压盖或右边缘裁切处已标注【待原图核对】，待获取原图后人工复核。",
+          "reviewStatus": "needs_review",
+          "uncertainty": "format_lossy",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "河南大学考试墙",
+              "河南大学小过儿"
+            ]
+          },
+          "bytes": 1035159,
+          "sha256": "020b5e2de828142c79f05595f05765a48d27aae9455c74a693c29e6678378058"
+        },
+        {
+          "subject": "概率论与数理统计",
+          "role": "往年真题",
           "title": "概率论与数理统计_真题_2023-2024学年第1学期A卷.pdf",
           "publicPath": "概率论与数理统计/往年真题/概率论与数理统计_真题_2023-2024学年第1学期A卷.pdf",
           "sourceType": "course_group",
