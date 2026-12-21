@@ -1017,6 +1017,25 @@
           "licenseStatus": "learning-reference",
           "bytes": 567489,
           "sha256": "6e22b3c425c9c51700eeaf40349a4363432c38716a7689e60bdf196f88a10529"
+        },
+        {
+          "subject": "离散数学",
+          "role": "复习讲义",
+          "title": "离散数学 · 知识点与例题精讲",
+          "publicPath": "离散数学/复习讲义/离散数学_讲义_知识点与例题精讲.pdf",
+          "year": "2026 秋",
+          "sourceType": "personal-note",
+          "sourceNote": "本人根据离散数学课程课件（8章26份，共743页）与雨课堂作业资料整理，编写过程使用 AI 辅助，供期末复习使用；未包含个人信息。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 1037872,
+          "sha256": "010edda0ae2e287cc31106a5969817dae52095e76128b71113d72eee50963b5f",
+          "attribution": {
+            "authors": [
+              "流沙"
+            ]
+          }
         }
       ]
     },
@@ -8029,6 +8048,25 @@
               "于子倬"
             ]
           }
+        },
+        {
+          "subject": "数字逻辑",
+          "role": "复习讲义",
+          "title": "数字逻辑 · 知识点与例题精讲",
+          "publicPath": "数字逻辑/复习讲义/数字逻辑_讲义_知识点与例题精讲.pdf",
+          "year": "2026 秋",
+          "sourceType": "personal-note",
+          "sourceNote": "本人根据数字逻辑课程课件（7章，共861页）与《课后作业汇总-前8章》整理，编写过程使用 AI 辅助，供期末复习使用；未包含个人信息。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 840080,
+          "sha256": "03484ad29b23665a4107b52c5aeac881c0576a9ccb8e97f8255d0d4ea40f119a",
+          "attribution": {
+            "authors": [
+              "流沙"
+            ]
+          }
         }
       ]
     },
@@ -10296,6 +10334,31 @@
           "attribution": {
             "collectors": [
               "🌟"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "计算机系统基础",
+      "note": "收录同校公开复习资料。",
+      "assets": [
+        {
+          "subject": "计算机系统基础",
+          "role": "复习讲义",
+          "title": "计算机系统基础 · 知识点与例题精讲",
+          "publicPath": "计算机系统基础/复习讲义/计算机系统基础_讲义_知识点与例题精讲.pdf",
+          "year": "2026 秋",
+          "sourceType": "personal-note",
+          "sourceNote": "本人根据《计算机系统基础》课程课件（第1、3、4、5、6、7章）与袁春风《计算机系统基础（第2版）》整理，编写过程使用 AI 辅助，供期末复习使用；未包含个人信息。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 1296371,
+          "sha256": "d014cd3be87c2701af09e3f5ed42c6a3c751e3a369db0d71fd2bea40ef288092",
+          "attribution": {
+            "authors": [
+              "流沙"
             ]
           }
         }
