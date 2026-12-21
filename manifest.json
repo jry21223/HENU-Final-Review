@@ -8029,6 +8029,25 @@
               "于子倬"
             ]
           }
+        },
+        {
+          "subject": "数字逻辑",
+          "role": "复习讲义",
+          "title": "数字逻辑 · 知识点与例题精讲",
+          "publicPath": "数字逻辑/复习讲义/数字逻辑_讲义_知识点与例题精讲.pdf",
+          "year": "2026 秋",
+          "sourceType": "personal-note",
+          "sourceNote": "本人根据数字逻辑课程课件（7章，共861页）与《课后作业汇总-前8章》整理，编写过程使用 AI 辅助，供期末复习使用；未包含个人信息。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 840080,
+          "sha256": "03484ad29b23665a4107b52c5aeac881c0576a9ccb8e97f8255d0d4ea40f119a",
+          "attribution": {
+            "authors": [
+              "流沙"
+            ]
+          }
         }
       ]
     },
