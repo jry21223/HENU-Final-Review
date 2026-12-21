@@ -10363,6 +10363,32 @@
           }
         }
       ]
+    },
+    {
+      "name": "网络协议设计",
+      "note": "收录同校公开复习资料。",
+      "assets": [
+        {
+          "subject": "网络协议设计",
+          "role": "笔记总结",
+          "title": "网络协议设计与分析期末复习讲义",
+          "publicPath": "网络协议设计/笔记总结/网络协议设计与分析期末复习讲义.docx",
+          "year": "2026年冬",
+          "college": "软件学院",
+          "sourceType": "personal-note",
+          "sourceNote": "2026年冬本人自行整理",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 60807,
+          "sha256": "1196a9d599048febd62c368c52376a8044d49a7d23e2ea1c63e8639e6856b81d",
+          "attribution": {
+            "collectors": [
+              "失联奇男子"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
