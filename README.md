@@ -539,6 +539,12 @@ C++语言学习教材（C++ Primer Plus 等）。
 
 - 往年真题: [逻辑 A卷](%E9%80%BB%E8%BE%91%E5%AD%A6/%E5%BE%80%E5%B9%B4%E7%9C%9F%E9%A2%98/%E9%80%BB%E8%BE%91%20A%E5%8D%B7.docx)
 - 笔记总结: 3 个文件，见 [笔记总结/](%E9%80%BB%E8%BE%91%E5%AD%A6/%E7%AC%94%E8%AE%B0%E6%80%BB%E7%BB%93/)。
+
+### 网络协议设计
+
+收录同校公开复习资料。
+
+- 笔记总结: [网络协议设计与分析期末复习讲义](%E7%BD%91%E7%BB%9C%E5%8D%8F%E8%AE%AE%E8%AE%BE%E8%AE%A1/%E7%AC%94%E8%AE%B0%E6%80%BB%E7%BB%93/%E7%BD%91%E7%BB%9C%E5%8D%8F%E8%AE%AE%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%88%86%E6%9E%90%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0%E8%AE%B2%E4%B9%89.docx)
 <!-- MATERIALS:END -->
 
 ## 友情链接
