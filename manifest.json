@@ -3059,6 +3059,24 @@
           "licenseStatus": "learning-reference",
           "bytes": 1693182,
           "sha256": "0eefde4cb198d8265e3352d6754066ec381c95f8a057460caab8e42598c6ea16"
+        },
+        {
+          "subject": "计算机网络",
+          "role": "题库练习",
+          "title": "计算机网络_题库_雨课堂五次测试汇总与解析.pdf",
+          "publicPath": "计算机网络/题库练习/计算机网络_题库_雨课堂五次测试汇总与解析.pdf",
+          "bytes": 2260705,
+          "sha256": "57ba35806f4370e7b87cb9c7858ba9d97c8a3afb8b2938550c3d9d5449586cee",
+          "sourceType": "community-note",
+          "sourceNote": "五次课堂测试共66题，含复习用参考解析。同学投稿，供学习参考。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "折木柯南"
+            ]
+          }
         }
       ]
     },
@@ -7903,7 +7921,7 @@
     },
     {
       "name": "数字逻辑",
-      "note": "收录数字逻辑教材、课件、学习辅导与笔记。",
+      "note": "收录数字逻辑教材、课件、学习辅导与笔记。《数制编码与组合逻辑手写提要》由小鸭子姐姐提供。",
       "assets": [
         {
           "bytes": 6497936,
@@ -8065,6 +8083,42 @@
           "attribution": {
             "authors": [
               "流沙"
+            ]
+          }
+        },
+        {
+          "subject": "数字逻辑",
+          "role": "笔记总结",
+          "title": "数字逻辑_笔记_数制编码与组合逻辑手写提要.pdf",
+          "publicPath": "数字逻辑/笔记总结/数字逻辑_笔记_数制编码与组合逻辑手写提要.pdf",
+          "bytes": 4632379,
+          "sha256": "c142d978826ee4f950f2329f1d081396ed6139949f83f790f02326379a601323",
+          "sourceType": "community-note",
+          "sourceNote": "手写复习笔记，涵盖进制转换、逻辑代数和组合电路等内容。同学投稿，供学习参考。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "小鸭子姐姐"
+            ]
+          }
+        },
+        {
+          "subject": "数字逻辑",
+          "role": "笔记总结",
+          "title": "数字逻辑_笔记_第1至4章期末复习总结.pdf",
+          "publicPath": "数字逻辑/笔记总结/数字逻辑_笔记_第1至4章期末复习总结.pdf",
+          "bytes": 5164039,
+          "sha256": "c5df1d01586ee1d035959ad738b3530047d14e84c5b00f4cbc08547117a00b05",
+          "sourceType": "community-note",
+          "sourceNote": "前四章知识点与例题整理，含电路图及易错点。同学投稿，供学习参考。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "折木柯南"
             ]
           }
         }
