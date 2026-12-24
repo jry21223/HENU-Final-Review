@@ -12163,6 +12163,32 @@
             "常用组合逻辑电路",
             "期末复习总结"
           ]
+        },
+        {
+          "subject": "数字逻辑",
+          "role": "笔记总结",
+          "title": "数字逻辑_笔记_知识点手写总结.pdf",
+          "publicPath": "数字逻辑/笔记总结/数字逻辑_笔记_知识点手写总结.pdf",
+          "sourceType": "community-note",
+          "sourceNote": "同学提供的手写知识点总结。抽查开头、中段和结尾页面，内容为数制、逻辑代数和时序电路笔记，未发现姓名、学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "11"
+            ]
+          },
+          "intro": "数字逻辑手写知识点总结，涵盖数制转换、逻辑代数化简、编码器和触发器等期末常见内容。",
+          "tags": [
+            "数字逻辑笔记",
+            "数制转换",
+            "逻辑代数",
+            "编码器",
+            "触发器"
+          ],
+          "bytes": 51453251,
+          "sha256": "2237d2ee85fbc85e68d5c6a3da2096e735e1bb6a952947d0d0e64a3f82ca0c7c"
         }
       ]
     },
