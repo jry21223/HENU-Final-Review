@@ -4,8 +4,65 @@
   "subjects": [
     {
       "name": "高等数学A（一）",
-      "note": "收录高等数学A（一）电子版教材；另有五份扫描试卷重建稿及建筑学院期中卷，六份均附整理版参考答案，推定内容明确标注，来源与公开边界待复核。",
+      "note": "收录高等数学A（一）4 份往年真题（2023-2024 至 2025-2026 学年第 1 学期 A 卷，含软件类）及电子版教材；另有五份扫描试卷重建稿及建筑学院期中卷，六份均附整理版参考答案，推定内容明确标注，来源与公开边界待复核。",
       "assets": [
+        {
+          "subject": "高等数学A（一）",
+          "role": "往年真题",
+          "title": "高等数学A（一）_真题_2023-2024学年第1学期A卷.pdf",
+          "publicPath": "高等数学A（一）/往年真题/高等数学A（一）_真题_2023-2024学年第1学期A卷.pdf",
+          "year": "2023-2024",
+          "sourceType": "other",
+          "sourceNote": "河南大学官方期末试卷（原生矢量 PDF，2 页双栏版面，卷面 1–3/3），含「河南大学 2023～2024 学年第一学期期末考试 高等数学A（一）试卷 A 卷」抬头（闭卷、120 分钟、100 分）。经逐页核验不含个人隐私、水印或推广联络信息。保留河南大学官方抬头，无个人或群名署名。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 197806,
+          "sha256": "f8c11ad69c47888f109edf00918b2de0ffd6ff6cb7241c09c12ed267c3690533"
+        },
+        {
+          "subject": "高等数学A（一）",
+          "role": "往年真题",
+          "title": "高等数学A（一）_真题_2024-2025学年第1学期A卷.pdf",
+          "publicPath": "高等数学A（一）/往年真题/高等数学A（一）_真题_2024-2025学年第1学期A卷.pdf",
+          "year": "2024-2025",
+          "sourceType": "other",
+          "sourceNote": "河南大学官方期末试卷（原生矢量 PDF，2 页双栏版面，卷面 1–4/4），含「河南大学 2024～2025 学年第一学期期末考试 高等数学A（一）试卷 A 卷」抬头（闭卷、120 分钟、100 分，含两性一度题目说明）。经逐页核验不含个人隐私、水印或推广联络信息。保留河南大学官方抬头，无个人或群名署名。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 187239,
+          "sha256": "2b572a56b8b4759da4248d7d00252039f1dcf37f34bf714f70c174f8561f0488"
+        },
+        {
+          "subject": "高等数学A（一）",
+          "role": "往年真题",
+          "title": "高等数学A（一）_真题_2025-2026学年第1学期A卷.pdf",
+          "publicPath": "高等数学A（一）/往年真题/高等数学A（一）_真题_2025-2026学年第1学期A卷.pdf",
+          "year": "2025-2026",
+          "sourceType": "other",
+          "sourceNote": "河南大学官方期末试卷（原生矢量 PDF，2 页双栏版面，卷面 1–4/4），含「河南大学 2025～2026 学年第一学期期末考试 高等数学A（一）试卷 A 卷」抬头（闭卷、120 分钟、100 分，含两性一度题目说明）。经逐页核验不含个人隐私、水印或推广联络信息。保留河南大学官方抬头，无个人或群名署名。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 278866,
+          "sha256": "48488b0348edf3796fd71d7e98ed6a51b47904a92778f1dd1183f3c3930814b1"
+        },
+        {
+          "subject": "高等数学A（一）",
+          "role": "往年真题",
+          "title": "高等数学A（一）_真题_2025-2026学年第1学期A卷_软件类.pdf",
+          "publicPath": "高等数学A（一）/往年真题/高等数学A（一）_真题_2025-2026学年第1学期A卷_软件类.pdf",
+          "year": "2025-2026",
+          "major": "网络工程、软件工程、软件工程可视化方向、数智空间、工程智能软件等专业",
+          "sourceType": "other",
+          "sourceNote": "河南大学官方期末试卷（原生矢量 PDF，2 页双栏版面，卷面 1–3/3），含「河南大学 2025～2026 学年第一学期期末考试 高等数学A（一）试卷 A 卷」抬头及适用专业说明（闭卷、120 分钟、100 分）。经逐页核验不含个人隐私、水印或推广联络信息。保留河南大学官方抬头，无个人或群名署名。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "bytes": 169760,
+          "sha256": "1b91872bd29e34f6dc2e659c82a5b198d45477637b82387928d805a10d905051"
+        },
         {
           "subject": "高等数学A（一）",
           "role": "电子版教材",
