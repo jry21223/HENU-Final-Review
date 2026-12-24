@@ -5605,15 +5605,7 @@
             "collectors": [
               "李浩宇"
             ]
-          },
-          "intro": "面向软件工程课程复习的题库练习，涵盖生命周期模型选型、瀑布与快速原型、螺旋与敏捷模型优缺点对比，以及系统需求分析方法与实施过程，适合大题选做与期末备考。",
-          "tags": [
-            "生命周期模型",
-            "快速原型",
-            "敏捷开发",
-            "需求分析",
-            "大题选做"
-          ]
+          }
         },
         {
           "subject": "软件工程",
@@ -5632,15 +5624,7 @@
             "collectors": [
               "李浩宇"
             ]
-          },
-          "intro": "软件工程章节习题题库，覆盖初识软件工程、软件开发过程、高质量代码、团队开发管理、需求获取与文档化等主题，以选择题为主，适合课程同步练习与期末复习自测。",
-          "tags": [
-            "软件工程方法",
-            "软件开发过程",
-            "需求获取",
-            "章节习题",
-            "期末复习"
-          ]
+          }
         },
         {
           "subject": "软件工程",
@@ -5659,7 +5643,15 @@
             "collectors": [
               "李浩宇"
             ]
-          }
+          },
+          "intro": "面向软件工程课程复习的题库练习，涵盖生命周期模型选型、瀑布与快速原型、螺旋与敏捷模型优缺点对比，以及系统需求分析方法与实施过程，适合大题选做与期末备考。",
+          "tags": [
+            "生命周期模型",
+            "快速原型",
+            "敏捷开发",
+            "需求分析",
+            "大题选做"
+          ]
         },
         {
           "subject": "软件工程",
@@ -5678,7 +5670,15 @@
             "collectors": [
               "李浩宇"
             ]
-          }
+          },
+          "intro": "软件工程章节习题题库，覆盖初识软件工程、软件开发过程、高质量代码、团队开发管理、需求获取与文档化等主题，以选择题为主，适合课程同步练习与期末复习自测。",
+          "tags": [
+            "软件工程方法",
+            "软件开发过程",
+            "需求获取",
+            "章节习题",
+            "期末复习"
+          ]
         },
         {
           "subject": "软件工程",
@@ -6301,15 +6301,7 @@
             "collectors": [
               "李浩宇"
             ]
-          },
-          "intro": "面向Python程序设计课程，以思维导图梳理环境配置、变量与数据类型、输入输出及进制转换等基础内容，便于期末复习时快速梳理知识框架。",
-          "tags": [
-            "Python基础语法",
-            "数据类型",
-            "进制转换",
-            "环境配置",
-            "期末复习"
-          ]
+          }
         },
         {
           "subject": "Python程序设计",
@@ -6329,13 +6321,13 @@
               "李浩宇"
             ]
           },
-          "intro": "面向Python程序设计课程的期末练习题库，涵盖语言基础、常用数据类型、选择与循环等章节，题型含单选题、填空题与思考题，可用于期末复习自测与知识点查漏补缺。",
+          "intro": "面向Python程序设计课程，以思维导图梳理环境配置、变量与数据类型、输入输出及进制转换等基础内容，便于期末复习时快速梳理知识框架。",
           "tags": [
-            "Python语言基础",
+            "Python基础语法",
             "数据类型",
-            "选择与循环",
-            "期末复习题",
-            "题库练习"
+            "进制转换",
+            "环境配置",
+            "期末复习"
           ]
         },
         {
@@ -6355,7 +6347,15 @@
             "collectors": [
               "李浩宇"
             ]
-          }
+          },
+          "intro": "面向Python程序设计课程的期末练习题库，涵盖语言基础、常用数据类型、选择与循环等章节，题型含单选题、填空题与思考题，可用于期末复习自测与知识点查漏补缺。",
+          "tags": [
+            "Python语言基础",
+            "数据类型",
+            "选择与循环",
+            "期末复习题",
+            "题库练习"
+          ]
         },
         {
           "subject": "Python程序设计",
@@ -7207,6 +7207,25 @@
             "collectors": [
               "李浩宇"
             ]
+          }
+        },
+        {
+          "subject": "工程经济学",
+          "role": "笔记总结",
+          "title": "工程经济学_笔记_部分笔记.pdf",
+          "publicPath": "工程经济学/笔记总结/工程经济学_笔记_部分笔记.pdf",
+          "bytes": 24609131,
+          "sha256": "067b12980a4389bc6e99c95d1cc553899f1b69744cf433cc438624c800dcb19a",
+          "sourceType": "community-note",
+          "sourceNote": "同学整理的复习资料。",
+          "college": "河南大学",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "李浩宇"
+            ]
           },
           "intro": "工程经济学笔记总结，覆盖项目评价与决策方法、层次分析法及一致性检验、软件成本与工期测算、功能分解法与COCOMO模型，适用于课程复习与计算题梳理。",
           "tags": [
@@ -7219,13 +7238,13 @@
         },
         {
           "subject": "工程经济学",
-          "role": "笔记总结",
-          "title": "工程经济学_笔记_部分笔记.pdf",
-          "publicPath": "工程经济学/笔记总结/工程经济学_笔记_部分笔记.pdf",
-          "bytes": 24609131,
-          "sha256": "067b12980a4389bc6e99c95d1cc553899f1b69744cf433cc438624c800dcb19a",
-          "sourceType": "community-note",
-          "sourceNote": "同学整理的复习资料。",
+          "role": "课件",
+          "title": "工程经济学_课件_2软件工程经济学基础.pptx",
+          "publicPath": "工程经济学/课件/工程经济学_课件_2软件工程经济学基础.pptx",
+          "bytes": 9016854,
+          "sha256": "e3262c0e8b271e6a23f41f5562f25c854dc26f1aa62e34e7fe620b634903d0c5",
+          "sourceType": "teacher-courseware",
+          "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
@@ -7247,10 +7266,10 @@
         {
           "subject": "工程经济学",
           "role": "课件",
-          "title": "工程经济学_课件_2软件工程经济学基础.pptx",
-          "publicPath": "工程经济学/课件/工程经济学_课件_2软件工程经济学基础.pptx",
-          "bytes": 9016854,
-          "sha256": "e3262c0e8b271e6a23f41f5562f25c854dc26f1aa62e34e7fe620b634903d0c5",
+          "title": "工程经济学_课件_3成本工期与定价分析.pptx",
+          "publicPath": "工程经济学/课件/工程经济学_课件_3成本工期与定价分析.pptx",
+          "bytes": 6926421,
+          "sha256": "491714820f38c61b5d9fa2ce17da20ac9b56693df79d2faab6cd8c2410bd489d",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -7274,10 +7293,10 @@
         {
           "subject": "工程经济学",
           "role": "课件",
-          "title": "工程经济学_课件_3成本工期与定价分析.pptx",
-          "publicPath": "工程经济学/课件/工程经济学_课件_3成本工期与定价分析.pptx",
-          "bytes": 6926421,
-          "sha256": "491714820f38c61b5d9fa2ce17da20ac9b56693df79d2faab6cd8c2410bd489d",
+          "title": "工程经济学_课件_4-0、4-2经济效益社会效益与风险.pptx",
+          "publicPath": "工程经济学/课件/工程经济学_课件_4-0、4-2经济效益社会效益与风险.pptx",
+          "bytes": 1810074,
+          "sha256": "a27e9dfcc69fd8be2f7bafa87e7a5326c8f8623604d404fc56438360a72df79c",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -7301,10 +7320,10 @@
         {
           "subject": "工程经济学",
           "role": "课件",
-          "title": "工程经济学_课件_4-0、4-2经济效益社会效益与风险.pptx",
-          "publicPath": "工程经济学/课件/工程经济学_课件_4-0、4-2经济效益社会效益与风险.pptx",
-          "bytes": 1810074,
-          "sha256": "a27e9dfcc69fd8be2f7bafa87e7a5326c8f8623604d404fc56438360a72df79c",
+          "title": "工程经济学_课件_4-1经济效益分析现金流量法.ppt",
+          "publicPath": "工程经济学/课件/工程经济学_课件_4-1经济效益分析现金流量法.ppt",
+          "bytes": 2737152,
+          "sha256": "f1c1fc642cac16397695c65939e0ba7d237cbefaabda6ca9d41324c118b7848b",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -7326,10 +7345,10 @@
         {
           "subject": "工程经济学",
           "role": "课件",
-          "title": "工程经济学_课件_4-1经济效益分析现金流量法.ppt",
-          "publicPath": "工程经济学/课件/工程经济学_课件_4-1经济效益分析现金流量法.ppt",
-          "bytes": 2737152,
-          "sha256": "f1c1fc642cac16397695c65939e0ba7d237cbefaabda6ca9d41324c118b7848b",
+          "title": "工程经济学_课件_4-3风险与不确定性分析.pptx",
+          "publicPath": "工程经济学/课件/工程经济学_课件_4-3风险与不确定性分析.pptx",
+          "bytes": 1984371,
+          "sha256": "19de1b548fe696857bee275cb8181cf752139d9f2c017f073ae8ddf34ed64b21",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -7353,10 +7372,10 @@
         {
           "subject": "工程经济学",
           "role": "课件",
-          "title": "工程经济学_课件_4-3风险与不确定性分析.pptx",
-          "publicPath": "工程经济学/课件/工程经济学_课件_4-3风险与不确定性分析.pptx",
-          "bytes": 1984371,
-          "sha256": "19de1b548fe696857bee275cb8181cf752139d9f2c017f073ae8ddf34ed64b21",
+          "title": "工程经济学_课件_6进度计划制定与团队组织.pptx",
+          "publicPath": "工程经济学/课件/工程经济学_课件_6进度计划制定与团队组织.pptx",
+          "bytes": 4201106,
+          "sha256": "b6e4867362b58e2d9ec4acd7d5f95d1f5685376de803598c36001c829983e3f0",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -7379,13 +7398,13 @@
         },
         {
           "subject": "工程经济学",
-          "role": "课件",
-          "title": "工程经济学_课件_6进度计划制定与团队组织.pptx",
-          "publicPath": "工程经济学/课件/工程经济学_课件_6进度计划制定与团队组织.pptx",
-          "bytes": 4201106,
-          "sha256": "b6e4867362b58e2d9ec4acd7d5f95d1f5685376de803598c36001c829983e3f0",
-          "sourceType": "teacher-courseware",
-          "sourceNote": "同学提供的课程公开课件。",
+          "role": "题库练习",
+          "title": "工程经济学_题库练习_作业.pdf",
+          "publicPath": "工程经济学/题库练习/工程经济学_题库练习_作业.pdf",
+          "bytes": 1829628,
+          "sha256": "9fdd42ce08f70577016aa5110c5edd8d0802f1ddabcbb8580151ddb807955baf",
+          "sourceType": "community-note",
+          "sourceNote": "同学整理的复习资料。",
           "college": "河南大学",
           "reviewStatus": "basic-reviewed",
           "containsPersonalInfo": false,
@@ -7403,25 +7422,6 @@
             "项目评价",
             "课后作业"
           ]
-        },
-        {
-          "subject": "工程经济学",
-          "role": "题库练习",
-          "title": "工程经济学_题库练习_作业.pdf",
-          "publicPath": "工程经济学/题库练习/工程经济学_题库练习_作业.pdf",
-          "bytes": 1829628,
-          "sha256": "9fdd42ce08f70577016aa5110c5edd8d0802f1ddabcbb8580151ddb807955baf",
-          "sourceType": "community-note",
-          "sourceNote": "同学整理的复习资料。",
-          "college": "河南大学",
-          "reviewStatus": "basic-reviewed",
-          "containsPersonalInfo": false,
-          "licenseStatus": "learning-reference",
-          "attribution": {
-            "collectors": [
-              "李浩宇"
-            ]
-          }
         },
         {
           "subject": "工程经济学",
@@ -9007,6 +9007,25 @@
             "collectors": [
               "李浩宇"
             ]
+          }
+        },
+        {
+          "subject": "计算机操作系统",
+          "role": "课件",
+          "title": "计算机操作系统_课件_第1章Chapter1.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第1章Chapter1.pdf",
+          "bytes": 3949826,
+          "sha256": "006d8b87a8308054308773e17b4ed3df119a3ecdbeaca511110efefc15f69744",
+          "sourceType": "teacher-courseware",
+          "sourceNote": "同学提供的课程公开课件。",
+          "college": "河南大学",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "李浩宇"
+            ]
           },
           "intro": "本课件为计算机操作系统课程第一章引论，涵盖操作系统的目标、作用与发展动力，并介绍发展过程、基本特性、主要功能与结构设计，适合课前预习与期末复习使用。",
           "tags": [
@@ -9020,10 +9039,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第1章Chapter1.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第1章Chapter1.pdf",
-          "bytes": 3949826,
-          "sha256": "006d8b87a8308054308773e17b4ed3df119a3ecdbeaca511110efefc15f69744",
+          "title": "计算机操作系统_课件_第2章Chapter2P1.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第2章Chapter2P1.pdf",
+          "bytes": 4535462,
+          "sha256": "15c574f137e12537764395139f79b4a5440cfe8389b08611e05f65a017a7631e",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9047,10 +9066,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第2章Chapter2P1.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第2章Chapter2P1.pdf",
-          "bytes": 4535462,
-          "sha256": "15c574f137e12537764395139f79b4a5440cfe8389b08611e05f65a017a7631e",
+          "title": "计算机操作系统_课件_第2章Chapter2P2.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第2章Chapter2P2.pdf",
+          "bytes": 3544005,
+          "sha256": "15c2b95f6e36dc7fefa26cd1091b91a85425371d9ebf3b8cf0a2f8502cd6ebca",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9074,10 +9093,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第2章Chapter2P2.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第2章Chapter2P2.pdf",
-          "bytes": 3544005,
-          "sha256": "15c2b95f6e36dc7fefa26cd1091b91a85425371d9ebf3b8cf0a2f8502cd6ebca",
+          "title": "计算机操作系统_课件_第3章.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第3章.pdf",
+          "bytes": 1652155,
+          "sha256": "9b117f877d25a11ef5967d59a569fd8617e9db8b8df25f5cedc64085c7dee2e4",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9101,10 +9120,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第3章.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第3章.pdf",
-          "bytes": 1652155,
-          "sha256": "9b117f877d25a11ef5967d59a569fd8617e9db8b8df25f5cedc64085c7dee2e4",
+          "title": "计算机操作系统_课件_第4章.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第4章.pdf",
+          "bytes": 3662006,
+          "sha256": "6b4171f2f7d1b11398dd5b98360c85aa52583a9d16bd7062d34346b8fa14d9d5",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9128,10 +9147,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第4章.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第4章.pdf",
-          "bytes": 3662006,
-          "sha256": "6b4171f2f7d1b11398dd5b98360c85aa52583a9d16bd7062d34346b8fa14d9d5",
+          "title": "计算机操作系统_课件_第5章.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第5章.pdf",
+          "bytes": 1248978,
+          "sha256": "3c78e24651ba782d3b7a67b404ee7cb9341f5514c6acd722d156e1c918622e80",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9155,10 +9174,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第5章.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第5章.pdf",
-          "bytes": 1248978,
-          "sha256": "3c78e24651ba782d3b7a67b404ee7cb9341f5514c6acd722d156e1c918622e80",
+          "title": "计算机操作系统_课件_第6章.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第6章.pdf",
+          "bytes": 2359425,
+          "sha256": "10c953ea387084f39b6b4285bcf72de11266baa9e592c31db8546378bbb7d7a2",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9182,10 +9201,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第6章.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第6章.pdf",
-          "bytes": 2359425,
-          "sha256": "10c953ea387084f39b6b4285bcf72de11266baa9e592c31db8546378bbb7d7a2",
+          "title": "计算机操作系统_课件_第7章.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第7章.pdf",
+          "bytes": 1343442,
+          "sha256": "162f002a53e2b566943002965f2fddb9e1d8db8a9e1cedb61ba3b035d8602629",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9209,10 +9228,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第7章.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第7章.pdf",
-          "bytes": 1343442,
-          "sha256": "162f002a53e2b566943002965f2fddb9e1d8db8a9e1cedb61ba3b035d8602629",
+          "title": "计算机操作系统_课件_第一章.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第一章.pdf",
+          "bytes": 611419,
+          "sha256": "fcbc149cf97a3bdd4c24ea89831ab216be4e73472b052c50a31351aabbb628b4",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9236,10 +9255,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第一章.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第一章.pdf",
-          "bytes": 611419,
-          "sha256": "fcbc149cf97a3bdd4c24ea89831ab216be4e73472b052c50a31351aabbb628b4",
+          "title": "计算机操作系统_课件_第三章处理机调度与死锁.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第三章处理机调度与死锁.pdf",
+          "bytes": 1212804,
+          "sha256": "c47010528f6433f738d4eae6dec7a64eb547186ae2d8d3a931b7731af84ed40e",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9263,10 +9282,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第三章处理机调度与死锁.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第三章处理机调度与死锁.pdf",
-          "bytes": 1212804,
-          "sha256": "c47010528f6433f738d4eae6dec7a64eb547186ae2d8d3a931b7731af84ed40e",
+          "title": "计算机操作系统_课件_第二章进程管理.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第二章进程管理.pdf",
+          "bytes": 1001473,
+          "sha256": "1f8a90abe5337ef35c461a49c8097f2f923368723822f0d32e5c3a364a730d05",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9290,10 +9309,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第二章进程管理.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第二章进程管理.pdf",
-          "bytes": 1001473,
-          "sha256": "1f8a90abe5337ef35c461a49c8097f2f923368723822f0d32e5c3a364a730d05",
+          "title": "计算机操作系统_课件_第五章设备管理.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第五章设备管理.pdf",
+          "bytes": 2251953,
+          "sha256": "fd40ecb996ca966866b77fbe3c3d59b0fb31320b398051273175cc256d4b5b8d",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9317,10 +9336,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第五章设备管理.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第五章设备管理.pdf",
-          "bytes": 2251953,
-          "sha256": "fd40ecb996ca966866b77fbe3c3d59b0fb31320b398051273175cc256d4b5b8d",
+          "title": "计算机操作系统_课件_第六章文件管理.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第六章文件管理.pdf",
+          "bytes": 150559,
+          "sha256": "a4802a0dc979c03c43a0bdcf9f3a961c58d476455ce3c40127276d98ae49f15d",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9344,10 +9363,10 @@
         {
           "subject": "计算机操作系统",
           "role": "课件",
-          "title": "计算机操作系统_课件_第六章文件管理.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第六章文件管理.pdf",
-          "bytes": 150559,
-          "sha256": "a4802a0dc979c03c43a0bdcf9f3a961c58d476455ce3c40127276d98ae49f15d",
+          "title": "计算机操作系统_课件_第四章存储器管理.pdf",
+          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第四章存储器管理.pdf",
+          "bytes": 3157757,
+          "sha256": "74085f86e60684074b9ad2780fb054fb2ec4e40f420889a9a141b632d0f445d9",
           "sourceType": "teacher-courseware",
           "sourceNote": "同学提供的课程公开课件。",
           "college": "河南大学",
@@ -9367,25 +9386,6 @@
             "虚拟存储器",
             "地址映射"
           ]
-        },
-        {
-          "subject": "计算机操作系统",
-          "role": "课件",
-          "title": "计算机操作系统_课件_第四章存储器管理.pdf",
-          "publicPath": "计算机操作系统/课件/计算机操作系统_课件_第四章存储器管理.pdf",
-          "bytes": 3157757,
-          "sha256": "74085f86e60684074b9ad2780fb054fb2ec4e40f420889a9a141b632d0f445d9",
-          "sourceType": "teacher-courseware",
-          "sourceNote": "同学提供的课程公开课件。",
-          "college": "河南大学",
-          "reviewStatus": "basic-reviewed",
-          "containsPersonalInfo": false,
-          "licenseStatus": "learning-reference",
-          "attribution": {
-            "collectors": [
-              "李浩宇"
-            ]
-          }
         },
         {
           "subject": "计算机操作系统",
@@ -9491,15 +9491,7 @@
             "collectors": [
               "李浩宇"
             ]
-          },
-          "intro": "软件体系结构期末复习题库，涵盖建模、4+1视图、构件与连接件、分层系统、B/S与C/S、SOA、产品线、设计模式、UML交互图及管道过滤器风格等简答题，供梳理考点。",
-          "tags": [
-            "4+1视图模型",
-            "构件与连接件",
-            "分层系统",
-            "SOA架构",
-            "期末复习题"
-          ]
+          }
         },
         {
           "subject": "软件体系结构",
@@ -9537,7 +9529,15 @@
             "collectors": [
               "李浩宇"
             ]
-          }
+          },
+          "intro": "软件体系结构期末复习题库，涵盖建模、4+1视图、构件与连接件、分层系统、B/S与C/S、SOA、产品线、设计模式、UML交互图及管道过滤器风格等简答题，供梳理考点。",
+          "tags": [
+            "4+1视图模型",
+            "构件与连接件",
+            "分层系统",
+            "SOA架构",
+            "期末复习题"
+          ]
         },
         {
           "subject": "软件体系结构",
@@ -10509,6 +10509,25 @@
             "collectors": [
               "李浩宇"
             ]
+          }
+        },
+        {
+          "subject": "软件项目管理",
+          "role": "笔记总结",
+          "title": "软件项目管理_笔记_简要笔记.pdf",
+          "publicPath": "软件项目管理/笔记总结/软件项目管理_笔记_简要笔记.pdf",
+          "bytes": 3330670,
+          "sha256": "ba7eb9698996b478e58775506910b12fb9f52791841e7d2a51fe53bb3b81979e",
+          "sourceType": "community-note",
+          "sourceNote": "同学整理的复习资料。",
+          "college": "河南大学",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "李浩宇"
+            ]
           },
           "intro": "面向软件项目管理课程的简要笔记，梳理项目与项目管理定义、项目干系人、软件项目特征及范围、质量、成本、交期四大变量，适合课程复习与要点回顾。",
           "tags": [
@@ -10521,11 +10540,11 @@
         },
         {
           "subject": "软件项目管理",
-          "role": "笔记总结",
-          "title": "软件项目管理_笔记_简要笔记.pdf",
-          "publicPath": "软件项目管理/笔记总结/软件项目管理_笔记_简要笔记.pdf",
-          "bytes": 3330670,
-          "sha256": "ba7eb9698996b478e58775506910b12fb9f52791841e7d2a51fe53bb3b81979e",
+          "role": "答案解析",
+          "title": "软件项目管理_答案解析_习题参考答案.pdf",
+          "publicPath": "软件项目管理/答案解析/软件项目管理_答案解析_习题参考答案.pdf",
+          "bytes": 325857,
+          "sha256": "1924ec4269756936942806044bd590654e5c1e5b41f51f5599c76780571fd914",
           "sourceType": "community-note",
           "sourceNote": "同学整理的复习资料。",
           "college": "河南大学",
@@ -10547,11 +10566,11 @@
         },
         {
           "subject": "软件项目管理",
-          "role": "答案解析",
-          "title": "软件项目管理_答案解析_习题参考答案.pdf",
-          "publicPath": "软件项目管理/答案解析/软件项目管理_答案解析_习题参考答案.pdf",
-          "bytes": 325857,
-          "sha256": "1924ec4269756936942806044bd590654e5c1e5b41f51f5599c76780571fd914",
+          "role": "题库练习",
+          "title": "软件项目管理_题库练习_期末复习题目.pdf",
+          "publicPath": "软件项目管理/题库练习/软件项目管理_题库练习_期末复习题目.pdf",
+          "bytes": 1423978,
+          "sha256": "1900fc19c8848ca7c4127f34c13ddcb50acce93d6615e1981518560368f4aeda",
           "sourceType": "community-note",
           "sourceNote": "同学整理的复习资料。",
           "college": "河南大学",
@@ -10569,25 +10588,6 @@
             "期末复习",
             "复习题目"
           ]
-        },
-        {
-          "subject": "软件项目管理",
-          "role": "题库练习",
-          "title": "软件项目管理_题库练习_期末复习题目.pdf",
-          "publicPath": "软件项目管理/题库练习/软件项目管理_题库练习_期末复习题目.pdf",
-          "bytes": 1423978,
-          "sha256": "1900fc19c8848ca7c4127f34c13ddcb50acce93d6615e1981518560368f4aeda",
-          "sourceType": "community-note",
-          "sourceNote": "同学整理的复习资料。",
-          "college": "河南大学",
-          "reviewStatus": "basic-reviewed",
-          "containsPersonalInfo": false,
-          "licenseStatus": "learning-reference",
-          "attribution": {
-            "collectors": [
-              "李浩宇"
-            ]
-          }
         },
         {
           "subject": "软件项目管理",
