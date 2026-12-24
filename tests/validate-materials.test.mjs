@@ -171,6 +171,67 @@ test('accepts a regular material file (the boundary check does not fire)', () =>
   assert.equal(result.status, 0, result.stderr);
 });
 
+test('accepts valid optional intro and tags metadata', () => {
+  const result = runValidator({
+    intro: '面向测试课程的习题整理，涵盖基础概念与典型例题，便于期末自测与查漏补缺。',
+    tags: ['基础概念', '典型例题', '期末自测'],
+  });
+
+  assert.equal(result.status, 0, result.stderr);
+});
+
+test('rejects intro that is empty, untrimmed, over 300 chars, or contains control/contact chars', () => {
+  const emptyResult = runValidator({ intro: '   ' });
+  assert.equal(emptyResult.status, 1);
+  assert.match(emptyResult.stderr, /intro must be a non-empty trimmed string/);
+
+  const longResult = runValidator({ intro: '测'.repeat(301) });
+  assert.equal(longResult.status, 1);
+  assert.match(longResult.stderr, /intro must be at most 300 characters/);
+
+  const controlResult = runValidator({ intro: '包含换行\n的简介。' });
+  assert.equal(controlResult.status, 1);
+  assert.match(controlResult.stderr, /intro must not contain control characters/);
+
+  const contactResult = runValidator({ intro: '如需答疑请联系 test@example.com 获取。' });
+  assert.equal(contactResult.status, 1);
+  assert.match(contactResult.stderr, /intro must not contain personal or contact details/);
+});
+
+test('rejects invalid tags (empty, over limit, too long, control chars, duplicate, contact details)', () => {
+  const emptyResult = runValidator({ tags: [] });
+  assert.equal(emptyResult.status, 1);
+  assert.match(emptyResult.stderr, /tags must be a non-empty array/);
+
+  const tooManyResult = runValidator({
+    tags: ['标签1', '标签2', '标签3', '标签4', '标签5', '标签6', '标签7', '标签8', '标签9'],
+  });
+  assert.equal(tooManyResult.status, 1);
+  assert.match(tooManyResult.stderr, /tags must contain at most 8 items/);
+
+  const tooLongResult = runValidator({ tags: ['长'.repeat(25)] });
+  assert.equal(tooLongResult.status, 1);
+  assert.match(tooLongResult.stderr, /must be at most 24 characters/);
+
+  const controlResult = runValidator({ tags: ['异常\t标签'] });
+  assert.equal(controlResult.status, 1);
+  assert.match(controlResult.stderr, /must not contain control characters/);
+
+  const dupResult = runValidator({ tags: ['TCP', 'tcp'] });
+  assert.equal(dupResult.status, 1);
+  assert.match(dupResult.stderr, /must not contain duplicate values/);
+
+  const contactResult = runValidator({ tags: ['QQ:12345678'] });
+  assert.equal(contactResult.status, 1);
+  assert.match(contactResult.stderr, /must not contain personal or contact details/);
+
+  const topicResult = runValidator({
+    intro: '课件讲解进度条、日期选择器、二维码与弹窗等特殊组件。',
+    tags: ['二维码组件', '特殊组件'],
+  });
+  assert.equal(topicResult.status, 0, topicResult.stderr);
+});
+
 test('accepts canonical courseware role', () => {
   const result = runValidator({
     role: '课件',

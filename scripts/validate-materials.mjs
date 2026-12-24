@@ -81,6 +81,11 @@ const REVIEW_ONLY_UNCERTAINTIES = new Set([
   'public_boundary_uncertain'
 ]);
 
+const MAX_INTRO_RUNES = 300;
+const MAX_TAGS_COUNT = 8;
+const MAX_TAG_RUNES = 24;
+const CONTROL_CHAR_PATTERN = /\p{Cc}/u;
+
 const CONTACT_DETAIL_PATTERNS = [
   /[A-Z0-9._%+-]+\s*@\s*[A-Z0-9.-]+\.[A-Z]{2,}/i,
   /(?<!\d)1[3-9]\d{9}(?!\d)/,
@@ -148,6 +153,90 @@ function escapesRepository(fullPath) {
 
 function containsContactDetails(value) {
   return typeof value === 'string' && CONTACT_DETAIL_PATTERNS.some((pattern) => pattern.test(value));
+}
+
+// Intro and tags describe course content. A bare topic word such as 二维码
+// (the HarmonyOS QR component) is not a contact channel. Attribution and
+// source notes keep the broader CONTACT_DETAIL_PATTERNS check.
+const INTRO_CONTACT_PATTERNS = [
+  /[A-Z0-9._%+-]+\s*@\s*[A-Z0-9.-]+\.[A-Z]{2,}/i,
+  /(?<!\d)1[3-9]\d{9}(?!\d)/,
+  /QQ\s*[:：]?\s*[1-9]\d{4,11}/i,
+  /联系方式|联系邮箱|联系电话|手机号|微信号|群二维码|联系二维码/,
+];
+
+function containsIntroContactDetails(value) {
+  return typeof value === 'string' && INTRO_CONTACT_PATTERNS.some((pattern) => pattern.test(value));
+}
+
+function containsControlChars(value) {
+  return typeof value === 'string' && CONTROL_CHAR_PATTERN.test(value);
+}
+
+function runeLength(value) {
+  return [...value].length;
+}
+
+function validateIntro(asset, label) {
+  if (!('intro' in asset)) return;
+
+  const { intro } = asset;
+  if (typeof intro !== 'string' || intro.trim() !== intro || intro.length === 0) {
+    fail(`${label}: intro must be a non-empty trimmed string.`);
+    return;
+  }
+
+  if (runeLength(intro) > MAX_INTRO_RUNES) {
+    fail(`${label}: intro must be at most ${MAX_INTRO_RUNES} characters.`);
+  }
+
+  if (containsControlChars(intro)) {
+    fail(`${label}: intro must not contain control characters.`);
+  }
+
+  if (containsIntroContactDetails(intro)) {
+    fail(`${label}: intro must not contain personal or contact details.`);
+  }
+}
+
+function validateTags(asset, label) {
+  if (!('tags' in asset)) return;
+
+  const { tags } = asset;
+  if (!Array.isArray(tags) || tags.length === 0) {
+    fail(`${label}: tags must be a non-empty array of non-empty trimmed strings.`);
+    return;
+  }
+
+  if (tags.length > MAX_TAGS_COUNT) {
+    fail(`${label}: tags must contain at most ${MAX_TAGS_COUNT} items.`);
+  }
+
+  const seen = new Set();
+  for (const tag of tags) {
+    if (typeof tag !== 'string' || tag.trim() !== tag || tag.length === 0) {
+      fail(`${label}: tags must be a non-empty array of non-empty trimmed strings.`);
+      continue;
+    }
+
+    if (runeLength(tag) > MAX_TAG_RUNES) {
+      fail(`${label}: tag '${tag}' must be at most ${MAX_TAG_RUNES} characters.`);
+    }
+
+    if (containsControlChars(tag)) {
+      fail(`${label}: tag '${tag}' must not contain control characters.`);
+    }
+
+    if (containsIntroContactDetails(tag)) {
+      fail(`${label}: tag '${tag}' must not contain personal or contact details.`);
+    }
+
+    const key = tag.toLowerCase();
+    if (seen.has(key)) {
+      fail(`${label}: tags must not contain duplicate values (case-insensitive): '${tag}'.`);
+    }
+    seen.add(key);
+  }
 }
 
 function validateAttribution(asset, label) {
@@ -349,6 +438,8 @@ function validateAsset(subject, asset, seenPaths, seenHashes) {
   }
 
   validateAttribution(asset, label);
+  validateIntro(asset, label);
+  validateTags(asset, label);
 
   const hasApprovedContactException = asset.licenseStatus === 'teacher_shared_exception'
     && APPROVED_CONTACT_EXCEPTIONS.get(asset.publicPath) === asset.sha256;
