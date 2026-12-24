@@ -4785,6 +4785,112 @@
             "CDMA码分多址",
             "期末复习"
           ]
+        },
+        {
+          "subject": "计算机网络",
+          "role": "往年真题",
+          "title": "计算机网络_真题_试卷A卷.pdf",
+          "publicPath": "计算机网络/往年真题/计算机网络_真题_试卷A卷.pdf",
+          "college": "软件学院",
+          "sourceType": "course-group",
+          "sourceNote": "课程资料中的计算机网络试卷A卷，题型为选择、填空、简答和综合题，卷末附参考答案。抽查页面未发现姓名、学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "开◇开吣杺"
+            ]
+          },
+          "intro": "计算机网络闭卷试卷A卷，包含单项选择、填空、简答和综合题，卷末附有参考答案，可按正式试卷结构自测。",
+          "tags": [
+            "计算机网络真题",
+            "试卷A卷",
+            "选择题",
+            "综合题",
+            "期末复习"
+          ],
+          "bytes": 12620446,
+          "sha256": "a391f58ca9edb308f2b94d6105501b5214c4ce76f4b7565291d74c32a2b1ac0d"
+        },
+        {
+          "subject": "计算机网络",
+          "role": "往年真题",
+          "title": "计算机网络_真题_试卷B卷.pdf",
+          "publicPath": "计算机网络/往年真题/计算机网络_真题_试卷B卷.pdf",
+          "college": "软件学院",
+          "sourceType": "course-group",
+          "sourceNote": "课程资料中的计算机网络试卷B卷，题型为选择、填空和综合题，卷末附参考答案。抽查页面未发现姓名、学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "开◇开吣杺"
+            ]
+          },
+          "intro": "计算机网络闭卷试卷B卷，包含单项选择、填空和综合题，卷末附有参考答案，适合和A卷对照复习。",
+          "tags": [
+            "计算机网络真题",
+            "试卷B卷",
+            "选择题",
+            "填空题",
+            "期末复习"
+          ],
+          "bytes": 12665599,
+          "sha256": "aed8efa74c52b0cbc1bbf34e22fc13124bf9a0cb623914924caf39897f456845"
+        },
+        {
+          "subject": "计算机网络",
+          "role": "笔记总结",
+          "title": "计算机网络_笔记_思维导图.pdf",
+          "publicPath": "计算机网络/笔记总结/计算机网络_笔记_思维导图.pdf",
+          "sourceType": "community-note",
+          "sourceNote": "从课程资料压缩包中取出的四张思维导图，合并为一份PDF。内容覆盖概述、数据链路层、网络层和运输层，未发现姓名、学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "开◇开吣杺"
+            ]
+          },
+          "intro": "计算机网络思维导图，整理概述、数据链路层、网络层和运输层的知识结构，便于期末串讲时对照章节复习。",
+          "tags": [
+            "计算机网络笔记",
+            "思维导图",
+            "数据链路层",
+            "网络层",
+            "运输层"
+          ],
+          "bytes": 3043464,
+          "sha256": "2a8f6a21970f4853de8e528799a8f3669905d4b3df5fc73d9a3da450351d96cd"
+        },
+        {
+          "subject": "计算机网络",
+          "role": "笔记总结",
+          "title": "计算机网络_笔记_期末复习提纲_v1.pdf",
+          "publicPath": "计算机网络/笔记总结/计算机网络_笔记_期末复习提纲_v1.pdf",
+          "sourceType": "personal-note",
+          "sourceNote": "贡献者整理的期末复习提纲，按第8版章节列出要点，并附各章练习与解析。正文署名为公开昵称，未发现学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "authors": [
+              "折木柯南"
+            ]
+          },
+          "intro": "计算机网络期末复习提纲，按章节整理概述、物理层、数据链路层、网络层和运输层要点，并附练习与解析。",
+          "tags": [
+            "计算机网络笔记",
+            "复习提纲",
+            "物理层",
+            "网络层",
+            "运输层"
+          ],
+          "bytes": 2772705,
+          "sha256": "10760eb2447f996e8cf0309e98ed340949c7016e19b1ba2a466c5b20302ac573"
         }
       ]
     },
