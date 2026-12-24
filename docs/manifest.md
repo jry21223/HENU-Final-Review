@@ -83,6 +83,8 @@ node scripts/refresh-manifest-metadata.mjs --write
 | `containsPersonalInfo` | `false` | 是否含个人信息；公开仓库不得为 `true`。 |
 | `licenseStatus` | `learning-reference` | 公开/授权边界说明。 |
 | `attribution` | 见下文 | 可选公开署名。 |
+| `intro` | `面向离散数学期末复习……` | 可选资料简介，非空去首尾空白字符串，≤300 字，不得含控制字符、邮箱、手机号、QQ 号或联系方式短语。课程术语（如二维码组件）可以保留。 |
+| `tags` | `["命题逻辑", "集合论", "图论"]` | 可选知识点标签数组，1–8 条非空去首尾空白字符串，单条 ≤24 字，大小写无关去重，不得含控制字符、邮箱、手机号、QQ 号或联系方式短语。 |
 
 `node scripts/validate-materials.mjs --strict-metadata` 会要求校验器定义的来源字段全部存在；普通 CI 暂未把所有历史资料强制提升到严格 metadata 模式。
 
