@@ -4785,6 +4785,112 @@
             "CDMA码分多址",
             "期末复习"
           ]
+        },
+        {
+          "subject": "计算机网络",
+          "role": "往年真题",
+          "title": "计算机网络_真题_试卷A卷.pdf",
+          "publicPath": "计算机网络/往年真题/计算机网络_真题_试卷A卷.pdf",
+          "college": "软件学院",
+          "sourceType": "course-group",
+          "sourceNote": "课程资料中的计算机网络试卷A卷，题型为选择、填空、简答和综合题，卷末附参考答案。抽查页面未发现姓名、学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "开◇开吣杺"
+            ]
+          },
+          "intro": "计算机网络闭卷试卷A卷，包含单项选择、填空、简答和综合题，卷末附有参考答案，可按正式试卷结构自测。",
+          "tags": [
+            "计算机网络真题",
+            "试卷A卷",
+            "选择题",
+            "综合题",
+            "期末复习"
+          ],
+          "bytes": 12620446,
+          "sha256": "a391f58ca9edb308f2b94d6105501b5214c4ce76f4b7565291d74c32a2b1ac0d"
+        },
+        {
+          "subject": "计算机网络",
+          "role": "往年真题",
+          "title": "计算机网络_真题_试卷B卷.pdf",
+          "publicPath": "计算机网络/往年真题/计算机网络_真题_试卷B卷.pdf",
+          "college": "软件学院",
+          "sourceType": "course-group",
+          "sourceNote": "课程资料中的计算机网络试卷B卷，题型为选择、填空和综合题，卷末附参考答案。抽查页面未发现姓名、学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "开◇开吣杺"
+            ]
+          },
+          "intro": "计算机网络闭卷试卷B卷，包含单项选择、填空和综合题，卷末附有参考答案，适合和A卷对照复习。",
+          "tags": [
+            "计算机网络真题",
+            "试卷B卷",
+            "选择题",
+            "填空题",
+            "期末复习"
+          ],
+          "bytes": 12665599,
+          "sha256": "aed8efa74c52b0cbc1bbf34e22fc13124bf9a0cb623914924caf39897f456845"
+        },
+        {
+          "subject": "计算机网络",
+          "role": "笔记总结",
+          "title": "计算机网络_笔记_思维导图.pdf",
+          "publicPath": "计算机网络/笔记总结/计算机网络_笔记_思维导图.pdf",
+          "sourceType": "community-note",
+          "sourceNote": "从课程资料压缩包中取出的四张思维导图，合并为一份PDF。内容覆盖概述、数据链路层、网络层和运输层，未发现姓名、学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "开◇开吣杺"
+            ]
+          },
+          "intro": "计算机网络思维导图，整理概述、数据链路层、网络层和运输层的知识结构，便于期末串讲时对照章节复习。",
+          "tags": [
+            "计算机网络笔记",
+            "思维导图",
+            "数据链路层",
+            "网络层",
+            "运输层"
+          ],
+          "bytes": 3043464,
+          "sha256": "2a8f6a21970f4853de8e528799a8f3669905d4b3df5fc73d9a3da450351d96cd"
+        },
+        {
+          "subject": "计算机网络",
+          "role": "笔记总结",
+          "title": "计算机网络_笔记_期末复习提纲_v1.pdf",
+          "publicPath": "计算机网络/笔记总结/计算机网络_笔记_期末复习提纲_v1.pdf",
+          "sourceType": "personal-note",
+          "sourceNote": "贡献者整理的期末复习提纲，按第8版章节列出要点，并附各章练习与解析。正文署名为公开昵称，未发现学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "authors": [
+              "折木柯南"
+            ]
+          },
+          "intro": "计算机网络期末复习提纲，按章节整理概述、物理层、数据链路层、网络层和运输层要点，并附练习与解析。",
+          "tags": [
+            "计算机网络笔记",
+            "复习提纲",
+            "物理层",
+            "网络层",
+            "运输层"
+          ],
+          "bytes": 2772705,
+          "sha256": "10760eb2447f996e8cf0309e98ed340949c7016e19b1ba2a466c5b20302ac573"
         }
       ]
     },
@@ -12057,6 +12163,32 @@
             "常用组合逻辑电路",
             "期末复习总结"
           ]
+        },
+        {
+          "subject": "数字逻辑",
+          "role": "笔记总结",
+          "title": "数字逻辑_笔记_知识点手写总结.pdf",
+          "publicPath": "数字逻辑/笔记总结/数字逻辑_笔记_知识点手写总结.pdf",
+          "sourceType": "community-note",
+          "sourceNote": "同学提供的手写知识点总结。抽查开头、中段和结尾页面，内容为数制、逻辑代数和时序电路笔记，未发现姓名、学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "11"
+            ]
+          },
+          "intro": "数字逻辑手写知识点总结，涵盖数制转换、逻辑代数化简、编码器和触发器等期末常见内容。",
+          "tags": [
+            "数字逻辑笔记",
+            "数制转换",
+            "逻辑代数",
+            "编码器",
+            "触发器"
+          ],
+          "bytes": 51453251,
+          "sha256": "2237d2ee85fbc85e68d5c6a3da2096e735e1bb6a952947d0d0e64a3f82ca0c7c"
         }
       ]
     },
@@ -12140,6 +12272,86 @@
             "算法分析",
             "线性表"
           ]
+        },
+        {
+          "subject": "数据结构",
+          "role": "题库练习",
+          "title": "数据结构_题库_过程性测试4.md",
+          "publicPath": "数据结构/题库练习/数据结构_题库_过程性测试4.md",
+          "sourceType": "community-note",
+          "sourceNote": "第7章图的过程性测试解析，含40道题的参考答案和逐题说明。其中一题引用的配图没有随文件提供，文字解析可以独立阅读。未发现姓名、学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "人间蒸发中"
+            ]
+          },
+          "intro": "数据结构第7章图的过程性测试解析，给出40道选择的参考答案，并说明连通性、遍历和存储结构的判断依据。",
+          "tags": [
+            "数据结构题库",
+            "图",
+            "过程性测试",
+            "深度优先",
+            "广度优先"
+          ],
+          "bytes": 21891,
+          "sha256": "46ac6c23159b893c618ac72c2721a798f997dd72980a6d32a49a326d7ac2e0da"
+        },
+        {
+          "subject": "数据结构",
+          "role": "笔记总结",
+          "title": "数据结构_笔记_实验7二叉树的应用.docx",
+          "publicPath": "数据结构/笔记总结/数据结构_笔记_实验7二叉树的应用.docx",
+          "college": "软件学院",
+          "sourceType": "course-group",
+          "sourceNote": "软件学院数据结构实验7要求。封面的姓名和学号栏为空，实验步骤尚未填写。已清除文档属性中的修改者记录。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "陈梓俊"
+            ]
+          },
+          "intro": "数据结构实验要求，说明二叉树的创建、先序后序与层序遍历、深度和非叶子结点统计，并给出验收输入和屏幕输出。",
+          "tags": [
+            "数据结构实验",
+            "二叉树",
+            "遍历",
+            "递归",
+            "层序遍历"
+          ],
+          "bytes": 35478,
+          "sha256": "86c216f43daa74b533d5ea9d2e219d672893fe56a717dc376078b76509e7634c"
+        },
+        {
+          "subject": "数据结构",
+          "role": "笔记总结",
+          "title": "数据结构_笔记_实验9图的遍历.docx",
+          "publicPath": "数据结构/笔记总结/数据结构_笔记_实验9图的遍历.docx",
+          "college": "软件学院",
+          "sourceType": "course-group",
+          "sourceNote": "软件学院数据结构实验9要求。封面的姓名和学号栏为空，实验步骤尚未填写。已清除文档属性中的修改者记录。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "陈梓俊"
+            ]
+          },
+          "intro": "数据结构实验要求，说明无向图的邻接矩阵构造、深度优先遍历和广度优先遍历，并给出一组验收用例。",
+          "tags": [
+            "数据结构实验",
+            "图的遍历",
+            "邻接矩阵",
+            "深度优先",
+            "广度优先"
+          ],
+          "bytes": 28829,
+          "sha256": "dd54fbf9bc5aa7bc585373fca7c590ab8b8b179fbb82b07ac9dd97f1b33045e8"
         }
       ]
     },
