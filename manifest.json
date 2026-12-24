@@ -12272,6 +12272,86 @@
             "算法分析",
             "线性表"
           ]
+        },
+        {
+          "subject": "数据结构",
+          "role": "题库练习",
+          "title": "数据结构_题库_过程性测试4.md",
+          "publicPath": "数据结构/题库练习/数据结构_题库_过程性测试4.md",
+          "sourceType": "community-note",
+          "sourceNote": "第7章图的过程性测试解析，含40道题的参考答案和逐题说明。其中一题引用的配图没有随文件提供，文字解析可以独立阅读。未发现姓名、学号或通讯号码。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "人间蒸发中"
+            ]
+          },
+          "intro": "数据结构第7章图的过程性测试解析，给出40道选择的参考答案，并说明连通性、遍历和存储结构的判断依据。",
+          "tags": [
+            "数据结构题库",
+            "图",
+            "过程性测试",
+            "深度优先",
+            "广度优先"
+          ],
+          "bytes": 21891,
+          "sha256": "46ac6c23159b893c618ac72c2721a798f997dd72980a6d32a49a326d7ac2e0da"
+        },
+        {
+          "subject": "数据结构",
+          "role": "笔记总结",
+          "title": "数据结构_笔记_实验7二叉树的应用.docx",
+          "publicPath": "数据结构/笔记总结/数据结构_笔记_实验7二叉树的应用.docx",
+          "college": "软件学院",
+          "sourceType": "course-group",
+          "sourceNote": "软件学院数据结构实验7要求。封面的姓名和学号栏为空，实验步骤尚未填写。已清除文档属性中的修改者记录。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "陈梓俊"
+            ]
+          },
+          "intro": "数据结构实验要求，说明二叉树的创建、先序后序与层序遍历、深度和非叶子结点统计，并给出验收输入和屏幕输出。",
+          "tags": [
+            "数据结构实验",
+            "二叉树",
+            "遍历",
+            "递归",
+            "层序遍历"
+          ],
+          "bytes": 35478,
+          "sha256": "86c216f43daa74b533d5ea9d2e219d672893fe56a717dc376078b76509e7634c"
+        },
+        {
+          "subject": "数据结构",
+          "role": "笔记总结",
+          "title": "数据结构_笔记_实验9图的遍历.docx",
+          "publicPath": "数据结构/笔记总结/数据结构_笔记_实验9图的遍历.docx",
+          "college": "软件学院",
+          "sourceType": "course-group",
+          "sourceNote": "软件学院数据结构实验9要求。封面的姓名和学号栏为空，实验步骤尚未填写。已清除文档属性中的修改者记录。",
+          "reviewStatus": "basic-reviewed",
+          "containsPersonalInfo": false,
+          "licenseStatus": "learning-reference",
+          "attribution": {
+            "collectors": [
+              "陈梓俊"
+            ]
+          },
+          "intro": "数据结构实验要求，说明无向图的邻接矩阵构造、深度优先遍历和广度优先遍历，并给出一组验收用例。",
+          "tags": [
+            "数据结构实验",
+            "图的遍历",
+            "邻接矩阵",
+            "深度优先",
+            "广度优先"
+          ],
+          "bytes": 28829,
+          "sha256": "dd54fbf9bc5aa7bc585373fca7c590ab8b8b179fbb82b07ac9dd97f1b33045e8"
         }
       ]
     },
