@@ -65,6 +65,12 @@ node scripts/update-readme.mjs
 
 PR 和 `main` 分支 push 会通过 GitHub Actions 自动检查资料结构与 README 目录是否和 `manifest.json` 同步。
 
+## 生态与友链
+
+- **计算机与数学方向（一科一仓，深挖专业课）**：[Henu-Kaguya](https://github.com/Henu-Kaguya/Henu-Kaguya)，CC BY-NC-SA 4.0；机器可读索引见 [external/henu-kaguya.json](external/henu-kaguya.json)。
+- **收录规则与完整清单**：见 [ECOSYSTEM.md](ECOSYSTEM.md) —— 只做索引与链接，**不镜像文件本体**；不接受任何付费或售卖性质的资料源。
+- **本仓库许可**：知识共享 署名-非商业性使用-相同方式共享 4.0 国际 (CC BY-NC-SA 4.0)，见 [LICENSE](LICENSE)。
+
 <!-- MATERIALS:START -->
 ## 科目目录
 

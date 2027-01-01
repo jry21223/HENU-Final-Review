@@ -1,0 +1,439 @@
+{
+  "generated_note": "索引快照，非实时。来源组织：https://github.com/Henu-Kaguya",
+  "upstream": {
+    "org": "Henu-Kaguya",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_file": "https://github.com/Henu-Kaguya/Henu-Kaguya/blob/main/LICENSE",
+    "contact_qq": "2734165908",
+    "contact_group": 764079194,
+    "hub": "https://github.com/Henu-Kaguya/Henu-Kaguya",
+    "last_checked": "2026-12-13"
+  },
+  "policy": "仅收录索引与链接，不镜像任何文件本体。转载其内容须署名并保持 CC BY-NC-SA 4.0，禁止任何商业或收费使用。",
+  "repos": [
+    {
+      "repo": "henu-kaguya.github.io",
+      "course": null,
+      "kind": "other",
+      "size_kb": 59651,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/henu-kaguya.github.io"
+    },
+    {
+      "repo": "Software-Engineering",
+      "course": "软件工程",
+      "kind": "course",
+      "size_kb": 40184,
+      "stars": 2,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Software-Engineering"
+    },
+    {
+      "repo": "CS-Small-Term",
+      "course": null,
+      "kind": "other",
+      "size_kb": 22983,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/CS-Small-Term"
+    },
+    {
+      "repo": "Introduction-to-Computer-Systems",
+      "course": "计算机系统概论",
+      "kind": "course",
+      "size_kb": 13916,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Introduction-to-Computer-Systems"
+    },
+    {
+      "repo": "CSharp-Network-Demo",
+      "course": null,
+      "kind": "other",
+      "size_kb": 13197,
+      "stars": 0,
+      "pushed": "2026-06-25",
+      "url": "https://github.com/Henu-Kaguya/CSharp-Network-Demo"
+    },
+    {
+      "repo": "CSharp-Programing-Demo",
+      "course": null,
+      "kind": "other",
+      "size_kb": 12206,
+      "stars": 0,
+      "pushed": "2026-06-25",
+      "url": "https://github.com/Henu-Kaguya/CSharp-Programing-Demo"
+    },
+    {
+      "repo": "Operating-System",
+      "course": "操作系统",
+      "kind": "course",
+      "size_kb": 11942,
+      "stars": 1,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Operating-System"
+    },
+    {
+      "repo": "Logic-Design",
+      "course": "逻辑设计",
+      "kind": "course",
+      "size_kb": 11265,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Logic-Design"
+    },
+    {
+      "repo": "Computer-Architecture",
+      "course": "计算机体系结构",
+      "kind": "course",
+      "size_kb": 10387,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Computer-Architecture"
+    },
+    {
+      "repo": "Natural-Language-Processing",
+      "course": "自然语言处理",
+      "kind": "course",
+      "size_kb": 7490,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Natural-Language-Processing"
+    },
+    {
+      "repo": "Computer-Graphics",
+      "course": "计算机图形学",
+      "kind": "course",
+      "size_kb": 7223,
+      "stars": 1,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Computer-Graphics"
+    },
+    {
+      "repo": "CSharp-Programing",
+      "course": "C#程序设计",
+      "kind": "course",
+      "size_kb": 6674,
+      "stars": 1,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/CSharp-Programing"
+    },
+    {
+      "repo": "Database-Principles",
+      "course": "数据库原理",
+      "kind": "course",
+      "size_kb": 6339,
+      "stars": 2,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Database-Principles"
+    },
+    {
+      "repo": "Machine-Learning",
+      "course": "机器学习",
+      "kind": "course",
+      "size_kb": 5716,
+      "stars": 1,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Machine-Learning"
+    },
+    {
+      "repo": "Principles-of-Computer-Organization",
+      "course": "计算机组成原理",
+      "kind": "course",
+      "size_kb": 5395,
+      "stars": 2,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Principles-of-Computer-Organization"
+    },
+    {
+      "repo": "Discrete-Mathematics",
+      "course": "离散数学",
+      "kind": "course",
+      "size_kb": 3844,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Discrete-Mathematics"
+    },
+    {
+      "repo": "Computer-Network",
+      "course": "计算机网络",
+      "kind": "course",
+      "size_kb": 3255,
+      "stars": 1,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Computer-Network"
+    },
+    {
+      "repo": "Compiler-Principles",
+      "course": "编译原理",
+      "kind": "course",
+      "size_kb": 2053,
+      "stars": 1,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Compiler-Principles"
+    },
+    {
+      "repo": "Microeconomics",
+      "course": "微观经济学",
+      "kind": "course",
+      "size_kb": 1873,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Microeconomics"
+    },
+    {
+      "repo": "Algorithmic-Design-and-Analysis",
+      "course": "算法设计与分析",
+      "kind": "course",
+      "size_kb": 1441,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Algorithmic-Design-and-Analysis"
+    },
+    {
+      "repo": "Data-Structures-Math",
+      "course": "数据结构（数院版）",
+      "kind": "course",
+      "size_kb": 1214,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Data-Structures-Math"
+    },
+    {
+      "repo": "Experiment-of-Logic-Design",
+      "course": "逻辑设计实验",
+      "kind": "course",
+      "size_kb": 940,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Experiment-of-Logic-Design"
+    },
+    {
+      "repo": "CSharp-Network-Application-Programming",
+      "course": "C#网络应用编程",
+      "kind": "course",
+      "size_kb": 674,
+      "stars": 1,
+      "pushed": "2026-06-25",
+      "url": "https://github.com/Henu-Kaguya/CSharp-Network-Application-Programming"
+    },
+    {
+      "repo": "Basic-Circuit-and-Electronics",
+      "course": "电路与电子学基础",
+      "kind": "course",
+      "size_kb": 674,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Basic-Circuit-and-Electronics"
+    },
+    {
+      "repo": "Operational-Research",
+      "course": "运筹学",
+      "kind": "course",
+      "size_kb": 492,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Operational-Research"
+    },
+    {
+      "repo": "C-Primer-Plus-Programming",
+      "course": null,
+      "kind": "other",
+      "size_kb": 477,
+      "stars": 0,
+      "pushed": "2026-06-25",
+      "url": "https://github.com/Henu-Kaguya/C-Primer-Plus-Programming"
+    },
+    {
+      "repo": "Henu-Kaguya",
+      "course": null,
+      "kind": "hub",
+      "size_kb": 179,
+      "stars": 55,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Henu-Kaguya"
+    },
+    {
+      "repo": "Operational-Research-Math",
+      "course": "运筹学（数院版）",
+      "kind": "course",
+      "size_kb": 105,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Operational-Research-Math"
+    },
+    {
+      "repo": "Digital-Image-Processing",
+      "course": "数字图像处理",
+      "kind": "course",
+      "size_kb": 82,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Digital-Image-Processing"
+    },
+    {
+      "repo": "Abstract-Algebra",
+      "course": "抽象代数",
+      "kind": "course",
+      "size_kb": 53,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Abstract-Algebra"
+    },
+    {
+      "repo": "Computer-Ethics",
+      "course": "计算机伦理",
+      "kind": "course",
+      "size_kb": 44,
+      "stars": 0,
+      "pushed": "2026-09-07",
+      "url": "https://github.com/Henu-Kaguya/Computer-Ethics"
+    },
+    {
+      "repo": "Introduction-to-Computer-Science",
+      "course": "计算机导论",
+      "kind": "course",
+      "size_kb": 28,
+      "stars": 0,
+      "pushed": "2026-08-13",
+      "url": "https://github.com/Henu-Kaguya/Introduction-to-Computer-Science"
+    },
+    {
+      "repo": "Mathematical-Analysis",
+      "course": "数学分析",
+      "kind": "course",
+      "size_kb": 25,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Mathematical-Analysis"
+    },
+    {
+      "repo": "Numerical-Analysis",
+      "course": "计算方法",
+      "kind": "course",
+      "size_kb": 22,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Numerical-Analysis"
+    },
+    {
+      "repo": "General-Physics-I",
+      "course": "普通物理一",
+      "kind": "course",
+      "size_kb": 22,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/General-Physics-I"
+    },
+    {
+      "repo": "Probability-Theory",
+      "course": "概率论",
+      "kind": "course",
+      "size_kb": 19,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Probability-Theory"
+    },
+    {
+      "repo": "Computational-Thinking-and-Innovation",
+      "course": "计算思维与创新",
+      "kind": "course",
+      "size_kb": 14,
+      "stars": 0,
+      "pushed": "2026-08-13",
+      "url": "https://github.com/Henu-Kaguya/Computational-Thinking-and-Innovation"
+    },
+    {
+      "repo": "Mathematical-Physics-Equations",
+      "course": "数学物理方程",
+      "kind": "course",
+      "size_kb": 12,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Mathematical-Physics-Equations"
+    },
+    {
+      "repo": "Situation-and-Policy",
+      "course": "形势与政策",
+      "kind": "course",
+      "size_kb": 11,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Situation-and-Policy"
+    },
+    {
+      "repo": "Real-Analysis",
+      "course": "实变函数",
+      "kind": "course",
+      "size_kb": 9,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Real-Analysis"
+    },
+    {
+      "repo": "Functional-Analysis",
+      "course": "泛函分析",
+      "kind": "course",
+      "size_kb": 9,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Functional-Analysis"
+    },
+    {
+      "repo": "Ordinary-Differential-Equations",
+      "course": "常微分方程",
+      "kind": "course",
+      "size_kb": 9,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Ordinary-Differential-Equations"
+    },
+    {
+      "repo": "Accounting",
+      "course": "会计学",
+      "kind": "course",
+      "size_kb": 8,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Accounting"
+    },
+    {
+      "repo": "Combinatorics",
+      "course": "组合数学",
+      "kind": "course",
+      "size_kb": 7,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/Combinatorics"
+    },
+    {
+      "repo": "HENU-Math",
+      "course": null,
+      "kind": "hub",
+      "size_kb": 3,
+      "stars": 0,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/HENU-Math"
+    },
+    {
+      "repo": "HENU-ComputerScience",
+      "course": null,
+      "kind": "hub",
+      "size_kb": 3,
+      "stars": 1,
+      "pushed": "2026-10-10",
+      "url": "https://github.com/Henu-Kaguya/HENU-ComputerScience"
+    },
+    {
+      "repo": "astra_course_comment_henu",
+      "course": null,
+      "kind": "other",
+      "size_kb": 0,
+      "stars": 0,
+      "pushed": "2026-09-15",
+      "url": "https://github.com/Henu-Kaguya/astra_course_comment_henu"
+    }
+  ]
+}
